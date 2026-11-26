@@ -1,0 +1,6 @@
+interaction,why it was rejected
+Zoom and pan (exploration),"No chart has more than 26 months or 12 countries: everything fits the screen, so zooming would only add effort"
+Drag to reposition (manipulation),"The order of the countries is set by the sort toggle; dragging rows would break the shared order of C4, C9, C7 and C8"
+Time as a third dimension: Play / animation (exploration),"Removed after the teacher's feedback: comparing frames relies on memory (change blindness, course 05); the ridgeline shows all months of all markets at once"
+Brushing a period on the timeline (focus and context),"Only 26 months: the year filter already narrows the period, and a brush is hard to use with the keyboard"
+Drill down from country to market segment,Market segment was left out in Part 3; it does not answer the seven questions
