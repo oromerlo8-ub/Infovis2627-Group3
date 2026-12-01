@@ -6,11 +6,11 @@
    WCAG AA on its background in both. */
 
 :root {
-  --bg: #EEF1F5;               /* page background */
+  --bg: #E4E8EE;               /* page background */
   --card: #FFFFFF;             /* cards: KPIs, charts, filters */
   --text: #1A1A1A;             /* 17.4:1 on white */
-  --text-secondary: #595959;   /* 7.0:1 on white, 6.2:1 on the page background */
-  --line: #DDDDDD;
+  --text-secondary: #444444;   /* 9.7:1 on white, 7.9:1 on the page background */
+  --line: #ADADAD;             /* card and control borders */
   --accent: #0072B2;           /* Okabe-Ito blue (the City Hotel): links and buttons, 5.2:1 on white */
   --accent-text: #FFFFFF;
   --focus: #0066CC;            /* focus outline, 5.6:1 on white */

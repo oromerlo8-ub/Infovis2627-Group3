@@ -18,13 +18,19 @@ We chose each chart by the function of its question in the Visual Vocabulary and
 
 ## Encoding, preattentive attributes and Gestalt
 
-Every main value is read by position or length, the most accurate channels of the course: the height of the lines in C1 and C3, the place of each dot in the dumbbell, the boxes along a common axis, and the height of each ridge above its own baseline, on one scale for all markets. Colour hue is a preattentive attribute, so we use it for categories only: blue for the City Hotel and vermilion for the Resort Hotel (Okabe–Ito), and bluish green for the selected country. Because Natalia has deuteranopia and the two hotel colours have almost the same lightness, each hotel also has its own line style, point shape and direct label (redundant coding). The selected country pops out through several attributes at once: green, a thicker outline, a bold name, a band behind its row and stripes in the boxes, so colour is never the only cue. No chart uses size, and nothing is animated.
+Every main value is read by position or length, the most accurate channels of the course: the height of the lines in C1 and C3, the place of each dot in the dumbbell, the boxes along a common axis, and the height of each ridge above its own baseline, on one scale for all markets. Colour hue is a preattentive attribute, so we use it for categories only: blue for the City Hotel and vermilion for the Resort Hotel (Okabe–Ito), and bluish green for the selected country. Because Natalia has deuteranopia and the two hotel colours have almost the same lightness, each hotel also has its own line style, point shape and direct label (redundant coding). The line charts label each line at its end instead of using a legend, so there is no going back and forth to a key. The selected country pops out through several attributes at once: green, a thicker outline, a bold name, a band behind its row and stripes in the boxes, so colour is never the only cue. No chart uses size, and nothing is animated.
+
+Order also encodes: months follow the calendar, and countries are sorted by guests (or A to Z) with Other last, in the same order in the dumbbell, the ridgeline and both box plots, so each country keeps its row.
 
 Gestalt laws organise the screens. By proximity, the cancellation heatmap and the price chart sit under the guests chart and share its months, and the box plots share the country order of the dumbbell. By similarity, both hotels keep the same colour and style in every chart and on both screens. Connectedness joins the months of a line and the two dots of a country in the dumbbell; enclosure groups each chart in its card and marks the linked month with an outline. The guests chart is the focal point of the main screen, with 46% of its area.
 
 ## Colour in the heatmap
 
-Colour is the weakest channel for a quantity, so in the heatmap it follows the course's rule: lightness of a single hue, darker meaning more. We use five ColorBrewer Purples classes (below 20% to 50% or more), clearly different in lightness, kept identical in the night theme so that "darker" never changes meaning, and we write the exact percentage in every cell. The colour shows the pattern at a glance, the number gives the value. This replaces the first version (seven very similar purples, reversed at night, with dots), which was hard to read.
+Colour is the weakest channel for a quantity, so in the heatmap it follows the course's rule: lightness of a single hue, darker meaning more. We use five ColorBrewer Purples classes (below 20% to 50% or more), clearly different in lightness, kept identical in the night theme so that "darker" never changes meaning, and we label every cell with its class (<20, ∼25, ∼35, ∼45 or ≥50), so the class can be read without comparing colours. The colour shows the pattern at a glance; the exact value is in the tooltip and the table. This replaces the first version (seven very similar purples, reversed at night, with dots), which was hard to read.
+
+## The map
+
+The map uses the Equal Earth projection, which keeps country areas true. Guest numbers are very skewed, so its single blue hue has five classes, one per power of ten (1 to 9 up to 10,000 or more), darker meaning more; grey means no guests.
 
 ## Prototype and how it answers the questions
 
@@ -32,7 +38,7 @@ Both screens share one frame (Figures 1 and 2): title, four key figures, a filte
 
 ## Figures
 
-![Wireframe of the main screen: header, four KPI boxes, a large line chart, a calendar heatmap with the percentage written in each cell and a smaller line chart, and a filter panel on the right.](images/lowfi_main_screen.png)
+![Wireframe of the main screen: header, four KPI boxes, a large line chart, a calendar heatmap with the class written in each cell and a smaller line chart, and a filter panel on the right.](images/lowfi_main_screen.png)
 
 *Figure 1. Our main screen layout at 1536 × 864 pixels.*
 

@@ -318,10 +318,20 @@ function listenToChart(name) {
       }
     });
   }
-  // A click on a country selects it; a second click on the selected country clears the selection
+  // A click on a country selects it; a second click on the selected country clears the selection. Besides the
+  // marks, the whole row of a country is clickable: its name on the left, the line of the dumbbell, the ridge
+  // and the empty space of the row (students' request, 1 December)
   if (['c4', 'c7', 'c8', 'c9'].indexOf(name) >= 0) {
     view.addEventListener('click', function (event, item) {
-      if (item && item.datum && item.datum.country_group) { toggleCountry(item.datum.country_group); }
+      if (item && item.datum && item.datum.country_group) { toggleCountry(item.datum.country_group); return; }
+      const country = rowCountryAt(name, event.clientX, event.clientY);
+      if (country) { toggleCountry(country); }
+    });
+    view.addEventListener('mousemove', function (event, item) {
+      const svg = document.querySelector('#' + name + ' svg.marks');
+      if (!svg) { return; }
+      const onCountry = (item && item.datum && item.datum.country_group) || rowCountryAt(name, event.clientX, event.clientY);
+      svg.style.cursor = onCountry ? 'pointer' : '';
     });
   }
   if (name === 'c5') {
@@ -332,6 +342,33 @@ function listenToChart(name) {
 }
 
 // ── I7, I9: selected country and sort order on the detail screen ────────────
+
+// The country of the row under the pointer, read from the country names the chart draws: the y axis labels of
+// C4, C7 and C8 (a row is centred on its label) or the names of the ridgeline C9 (a ridge rises above the line
+// its name sits on). null outside the rows, for example on the title or the x axis.
+function rowCountryAt(name, x, y) {
+  const container = document.getElementById(name);
+  const box = container.getBoundingClientRect();
+  if (x < box.left || x > box.right) { return null; }
+  const selector = name === 'c9' ? '#c9 .mark-text.role-mark text' : '#' + name + ' .role-axis-label text';
+  const known = new Set(DASHBOARD_DATA.country_medians.map(function (row) { return row.country_group; }));
+  const labels = Array.from(document.querySelectorAll(selector)).filter(function (t) { return known.has(t.textContent); })
+    .map(function (t) { const r = t.getBoundingClientRect(); return { country: t.textContent, top: r.top, bottom: r.bottom, middle: (r.top + r.bottom) / 2 }; })
+    .sort(function (a, b) { return a.middle - b.middle; });
+  if (!labels.length) { return null; }
+  const step = labels.length > 1 ? (labels[labels.length - 1].middle - labels[0].middle) / (labels.length - 1) : 20;
+  if (name === 'c9') {
+    // Each row goes from the line of the name above it down to its own line (a little below the name)
+    const lines = labels.map(function (l) { return l.bottom + 4; });
+    for (let i = 0; i < labels.length; i++) {
+      const from = i === 0 ? lines[0] - step : lines[i - 1];
+      if (y > from && y <= lines[i]) { return labels[i].country; }
+    }
+    return null;
+  }
+  const nearest = labels.reduce(function (best, l) { return Math.abs(l.middle - y) < Math.abs(best.middle - y) ? l : best; });
+  return Math.abs(nearest.middle - y) <= step / 2 ? nearest.country : null;
+}
 
 // The countries that can be selected: the top 10 and Other, and the countries of the list (at least 20 stays)
 function selectableRow(name) {
@@ -959,9 +996,9 @@ function boxRows() {
   }).sort(function (a, b) { return order.indexOf(a.country_group) - order.indexOf(b.country_group); });
 }
 
-// C9: the markets drawn (the top 10, not Other, and the selected country), each with its months
+// C9: the markets drawn (the selected country, the top 10 and Other at the bottom), each with its months
 function ridgeMarkets() {
-  const order = countryOrder().filter(function (c) { return c !== 'Other'; });
+  const order = countryOrder();
   return order.map(function (country) {
     const months = DASHBOARD_DATA.country_season.filter(function (row) {
       return forFilters(row) && row.country_group === country;
@@ -996,7 +1033,7 @@ function longText(name) {
     const field = { c1: 'guests', c2: 'cancel_rate', c3: 'median_price' }[name];
     const show = { c1: function (v) { return formatCount(v) + ' guests'; }, c2: formatPercent, c3: formatEuros }[name];
     // C2 is a heatmap: a reader also needs to know how its colour classes work
-    const intro = name === 'c2' ? 'Five colour classes of one hue, from below 20 % (lightest) to 50 % or more (darkest); the % is written in each cell. ' : '';
+    const intro = name === 'c2' ? 'Five colour classes of one hue, from below 20 % (lightest) to 50 % or more (darkest); each cell is labelled with its class: <20, ∼25, ∼35, ∼45 or ≥50. ' : '';
     return showing + intro + hotelsShown().map(function (hotel) {
       const rows = monthTableRows().filter(function (row) { return row.hotel === hotel; });
       const e = extremes(rows, function (row) { return row[field]; });
@@ -1026,7 +1063,7 @@ function longText(name) {
       return p.country + ' ' + MONTH_NAMES[p.peak.calendar_month - 1] + ' (' + formatPercent(p.peak.share) + ')';
     }).join(', ') + '. Most concentrated season: ' + sharpest.high.country + '; flattest: ' + sharpest.low.country + '.' +
       (summer.length ? ' Peak in July or August: ' + summer.join(', ') + '.' : '') +
-      (!STATE.country ? '' : selected ? ' Selected: ' + STATE.country + '.' : ' ' + STATE.country + ' is a group of many markets and is not drawn.') +
+      (!STATE.country ? '' : selected ? ' Selected: ' + STATE.country + '.' : '') +
       ' Every month is in the data table.';
   }
   if (name === 'c7' || name === 'c8') {

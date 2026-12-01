@@ -9,7 +9,7 @@ Bar and tick not continuous on both x and y,met,Boxes and median ticks have a no
 Rect (heatmap) with discrete x and y,met,C2: month (ordinal) by hotel and year (nominal); checked by code (rect_without_d_d)
 Same field not on x and y,met,Checked by code
 No stacking of means or medians,met,No stacking
-Soft: the main quantitative field is on position,adapted,"C2 shows the % cancelled by five classes of one hue (darker = more) and writes the % in each cell (a calendar heatmap, students' choice; colour revised after the teacher's feedback); all other measures are on position"
+Soft: the main quantitative field is on position,adapted,"C2 shows the % cancelled by five classes of one hue (darker = more) and labels each cell with its class, <20 to ≥50 (a calendar heatmap, students' choice; colour revised after the teacher's feedback); all other measures are on position"
 Soft: at most 12 bins,met,Heatmap: 5 classes (below 20 % to 50 % or more); map: 5 classes
 Soft: numeric fields are not nominal,met,Month numbers are ordinal (heatmap columns) or a time unit; years are rows or filters
 Soft: ordinal fields with more than 30 values treated as quantitative,met,No such field

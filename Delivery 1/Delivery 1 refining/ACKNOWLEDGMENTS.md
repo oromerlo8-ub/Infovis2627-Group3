@@ -24,7 +24,7 @@ Every decision of the group, and every deviation from these documents, was writt
 
 - Python with pandas, matplotlib, Vega-Altair 6.2, vl-convert and Playwright (checks in a headless browser).
 - Vega 6.2.0, Vega-Lite 6.4.1 and vega-embed 7.1.0, copied in `Part 6 - Implementation and Delivery/dashboard/lib/` with their BSD-3-Clause licences.
-- Patterns reused as inspiration: the WAI-ARIA select-only combobox (country list), an SVG overlay for the keyboard focus ring, and the DRACO hard rules, checked by our own code.
+- Patterns reused as inspiration: the WAI-ARIA select-only combobox (country list), an SVG overlay for the keyboard focus ring, and the DRACO hard rules (draco-core v0.0.6, UW Interactive Data Lab, Dominik Moritz et al., 2019), checked by our own code.
 
 ## Use of AI
 

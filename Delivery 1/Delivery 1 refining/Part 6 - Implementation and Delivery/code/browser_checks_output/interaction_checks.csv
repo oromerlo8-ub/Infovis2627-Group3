@@ -23,15 +23,20 @@ I11 Night mode,"pressed again, back to the light theme",True,light
 Notes about the data,the button opens the notes with the focus inside; Escape closes them and the focus goes back,True,"([True, True], [False, 'open-notes'])"
 I3 Filters kept between screens,the detail screen opens with City Hotel and 2016 chosen,True,City Hotel (Lisbon) · 2016
 I3 Filters kept between screens,"its KPI ""countries of origin"" is the City Hotel 2016 value",True,125
-I3 Filters kept between screens,C4 has one dot per country (11),True,"{'c4': 11, 'c9': 120, 'c7': 11, 'c8': 11}"
-I7 Select a country,"no country selected at first: KPIs for all guests, 10 ridges, nothing highlighted, ""No country"" disabled",True,"No country selected. Choose one in the list, or click a coun"
+I3 Filters kept between screens,C4 has one dot per country (11),True,"{'c4': 11, 'c9': 132, 'c7': 11, 'c8': 11}"
+I7 Select a country,"no country selected at first: KPIs for all guests, 11 ridges (top 10 and Other last), nothing highlighted, ""No country"" disabled",True,"No country selected. Choose one in the list, or click a coun"
 I7 Select a country,a click on a France dot writes France and its guests in the box (a live region),True,"France17,299 guests (11.9 %)Median stay: 3 nightsMedian adva"
 I7 Select a country,"France is highlighted in the four charts: 2 outlined dots, a striped box in C7 and C8, a green ridge",True,"{'c4': 2, 'c7': 1, 'c8': 1, 'c9': 1, 'c5': 0}"
 I7 Select a country,the KPIs follow the selection,True,"{'Countries of origin': '165', 'Largest market': 'Portugal', 'Guests from France': '17,299', 'France: cancelled': '18.6 %'}"
 I7 Select a country,a second click on France clears the selection,True,No country selected.
 I7 Select a country,a click on a point of a ridge selects its country (Germany),True,Germany
 I7 Select a country,a click on the Germany box clears it again,True,
-I7 Select a country,"Brazil, chosen in the list (outside the top 10), is added at the top of C4, C7 and C9 (an 11th ridge)",True,"(['Brazil', 'Portugal', 'United Kingdom'], ['Brazil', 'Portugal'])"
+I7 Select a country,"a click on a country name of C4 (France) selects it, and a second click clears it",True,France
+I7 Select a country,a click on the empty part of a row of C4 (Spain) selects that country,True,Spain
+I7 Select a country,a click on a market name of C9 (Italy) selects it,True,Italy
+I7 Select a country,"a click inside a ridge of C9 (Germany), away from its points, selects it",True,Germany
+I7 Select a country,a click on a country name of the box plots (Ireland) selects it,True,Ireland
+I7 Select a country,"Brazil, chosen in the list (outside the top 10), is added at the top of C4, C7 and C9 (a 12th ridge)",True,"(['Brazil', 'Portugal', 'United Kingdom'], ['Brazil', 'Portugal'])"
 I7 Select a country,its values are written in the box and the KPIs,True,"Brazil3,000 guests (2.1 %)Median stay: 3 nightsMedian advanc"
 I7 Previous / Next,Previous is disabled on the first country,True,True
 Fits the screen,"with a country selected, the filter panel still fits 1536 x 864 without scrolling",True,False

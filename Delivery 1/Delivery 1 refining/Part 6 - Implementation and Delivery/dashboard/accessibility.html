@@ -6,7 +6,7 @@
   <title>Accessibility help: hotel guests in Lisbon and the Algarve</title>
   <script src="theme.js"></script>
   <style>
-    :root { --bg: #FFFFFF; --text: #1A1A1A; --line: #DDDDDD; --head: #F5F5F5; --key: #F0F0F0; --link: #0066CC; color-scheme: light; }
+    :root { --bg: #FFFFFF; --text: #1A1A1A; --line: #ADADAD; --head: #F5F5F5; --key: #F0F0F0; --link: #0066CC; color-scheme: light; }
     :root[data-theme="dark"] { --bg: #1E1E1E; --text: #F2F2F2; --line: #3A3A3A; --head: #2A2A2A; --key: #333333; --link: #56B4E9; color-scheme: dark; }
     body { font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 760px; margin: 2rem auto;
            padding: 0 1.5rem; line-height: 1.6; color: var(--text); background: var(--bg); font-size: 16px; }
@@ -71,15 +71,17 @@
       <li><strong>Main screen:</strong> moving to a month in any chart marks the same month in the three charts (a
           dashed line in the line charts, a thick outline in the cancellations heatmap) and writes its values in the
           "Selected month" box. With the mouse, point at a month. In the heatmap, each row is a hotel and a year; the
-          cell shows the share of bookings cancelled as a number, and its colour is darker the more bookings were
-          cancelled (five classes of one colour, the same in the night mode).</li>
+          cell is labelled with its class of bookings cancelled (&lt;20, ∼25, ∼35, ∼45 or ≥50 %), and its colour is darker
+          the more bookings were cancelled (five classes of one colour, the same in the night mode). The exact value is
+          in the tooltip, the value box and the table.</li>
       <li><strong>Detail screen:</strong> no country is selected at first. Press <kbd>Enter</kbd> on a dot, a point of a
           ridge, a box or a country of the map to select that country in every chart and in the "Selected country" box; press
           it again, or use the "No country" button, to clear the selection. The selected country has a light green band behind its row, a bold name,
           bigger outlined dots, a green box with white stripes (<span class="swatch" aria-hidden="true"></span>),
-          a green ridge with a dark outline, and a green outline on the map. With the mouse, click a dot, a point of a
-          ridge, a box or a country of the map (click it again to clear it). In the season chart (ridgeline) each row
-          is a market and the height of its ridge is the share of its guests of the year who arrive each month. Any
+          a green ridge with a dark outline, and a green outline on the map. With the mouse, click a dot, a ridge, a box,
+          a country of the map, a country name on the left or anywhere on a country's row (click it again to clear it). In the season chart (ridgeline) each row
+          is a market (Other, all the smaller markets together, is the last row) and the height of its ridge is the
+          share of its guests of the year who arrive each month. Any
           other country with at least 20 stays can be chosen in the "Selected country" list; it then appears at the
           top of the country rows of every chart. Nothing on the dashboard moves by itself: there is no animation.</li>
     </ul>

@@ -1,6 +1,6 @@
 chart,main value read by,preattentive attribute (pop-out),Gestalt law
 C1 Guests per month,position on a common scale (y),hue + line style + point shape for the hotel (redundant),"connectedness (line), similarity (style), proximity of the direct label"
-C2 Cancellations,"lightness of one hue (darker = more), plus the number in the cell",darkest cells pop out (lightness),"proximity: rows of the same hotel, columns of the same month; enclosure of the linked month"
+C2 Cancellations,"lightness of one hue (darker = more), plus the class written in the cell",darkest cells pop out (lightness),"proximity: rows of the same hotel, columns of the same month; enclosure of the linked month"
 C3 Price per month,position on a common scale (y),same hotel encoding as C1,"similarity with C1 (same colours, styles, time axis)"
 C4 Dumbbell,position on a common scale (x),hue + shape for the hotel; length of the joining line = difference,"connectedness (line between the two dots), proximity (one row per country)"
 C5 Map,lightness of one hue (5 named classes),outline of the selected country,enclosure (country borders); a second view of C4

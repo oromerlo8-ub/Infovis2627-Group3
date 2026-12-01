@@ -115,7 +115,7 @@ Antonio, N., de Almeida, A. and Nunes, L. (2019). Hotel booking demand datasets.
 
 ## Target audience and reporting context
 
-We designed the dashboard for the analysts of a regional tourism observatory, a team of about four people who prepare a monthly report on Lisbon and the Algarve for the regional tourism board, their internal customer. They are used to line charts, bar charts and percentages, but not to statistical charts such as box plots, so every chart has a plain-language title and a data table. They will use it on an office desktop computer with a 16:9 screen, the only platform we design for, once a month when they write the report and occasionally when the board asks for a campaign. The data has no personal information, only aggregated bookings, so it can be shared inside the observatory without restrictions. Our bookings come from one city hotel in Lisbon and one resort in the Algarve: this gives the analysts two destinations to compare, but they would need records from more hotels before drawing conclusions about either region.
+We designed the dashboard for the analysts of a regional tourism observatory, a team of about four people who prepare a monthly report on Lisbon and the Algarve for the regional tourism board, their internal customer. They are used to all kinds of visualizations, especially to complex graphs showing multidimensional data and many casuistry. They will use it on an office desktop computer with a 16:9 screen, the only platform we design for, once a month when they write the report and occasionally when the board asks for a campaign. The data has no personal information, only aggregated bookings, so it can be shared inside the observatory without restrictions. Our bookings come from one city hotel in Lisbon and one resort in the Algarve: this gives the analysts two destinations to compare, but they would need records from more hotels before drawing conclusions about either region.
 
 ## Persona and scenario
 
@@ -158,7 +158,7 @@ Scenario: in the first days of each month, Natalia sits at her desk to prepare t
 
 ## Field selection and scope of analysis
 
-The course approaches a visualisation with TOBOGGAN: top-down, bottom-up and again. Part 1 explored the data bottom-up and Part 2 defined the audience and its questions top-down; this part is the "again" step, where we went back to the data with Natalia's seven questions. For each question, we checked which fields could answer it and how far the evidence from two hotels would take us.
+Part 1 explored the data bottom-up and Part 2 defined the audience and its questions top-down; this part is the "again" step, where we went back to the data with Natalia's seven questions. For each question, we checked which fields could answer it and how far the evidence from two hotels would take us.
 
 To see when each hotel was busiest, we needed arrival dates and guest numbers. To understand how a market travelled, we also needed the guests’ country, how long they stayed and how far ahead they booked. Together with nightly rates and cancellations, the records already covered those questions for both hotels. We could therefore leave market segment, customer type, deposit type and final reservation status out of the dashboard. A comparison across Lisbon and the Algarve as a whole would still need records from more hotels.
 
@@ -198,13 +198,19 @@ We chose each chart by the function of its question in the Visual Vocabulary and
 
 ## Encoding, preattentive attributes and Gestalt
 
-Every main value is read by position or length, the most accurate channels of the course: the height of the lines in C1 and C3, the place of each dot in the dumbbell, the boxes along a common axis, and the height of each ridge above its own baseline, on one scale for all markets. Colour hue is a preattentive attribute, so we use it for categories only: blue for the City Hotel and vermilion for the Resort Hotel (Okabe–Ito), and bluish green for the selected country. Because Natalia has deuteranopia and the two hotel colours have almost the same lightness, each hotel also has its own line style, point shape and direct label (redundant coding). The selected country pops out through several attributes at once: green, a thicker outline, a bold name, a band behind its row and stripes in the boxes, so colour is never the only cue. No chart uses size, and nothing is animated.
+Every main value is read by position or length, the most accurate channels of the course: the height of the lines in C1 and C3, the place of each dot in the dumbbell, the boxes along a common axis, and the height of each ridge above its own baseline, on one scale for all markets. Colour hue is a preattentive attribute, so we use it for categories only: blue for the City Hotel and vermilion for the Resort Hotel (Okabe–Ito), and bluish green for the selected country. Because Natalia has deuteranopia and the two hotel colours have almost the same lightness, each hotel also has its own line style, point shape and direct label (redundant coding). The line charts label each line at its end instead of using a legend, so there is no going back and forth to a key. The selected country pops out through several attributes at once: green, a thicker outline, a bold name, a band behind its row and stripes in the boxes, so colour is never the only cue. No chart uses size, and nothing is animated.
+
+Order also encodes: months follow the calendar, and countries are sorted by guests (or A to Z) with Other last, in the same order in the dumbbell, the ridgeline and both box plots, so each country keeps its row.
 
 Gestalt laws organise the screens. By proximity, the cancellation heatmap and the price chart sit under the guests chart and share its months, and the box plots share the country order of the dumbbell. By similarity, both hotels keep the same colour and style in every chart and on both screens. Connectedness joins the months of a line and the two dots of a country in the dumbbell; enclosure groups each chart in its card and marks the linked month with an outline. The guests chart is the focal point of the main screen, with 46% of its area.
 
 ## Colour in the heatmap
 
-Colour is the weakest channel for a quantity, so in the heatmap it follows the course's rule: lightness of a single hue, darker meaning more. We use five ColorBrewer Purples classes (below 20% to 50% or more), clearly different in lightness, kept identical in the night theme so that "darker" never changes meaning, and we write the exact percentage in every cell. The colour shows the pattern at a glance, the number gives the value. This replaces the first version (seven very similar purples, reversed at night, with dots), which was hard to read.
+Colour is the weakest channel for a quantity, so in the heatmap it follows the course's rule: lightness of a single hue, darker meaning more. We use five ColorBrewer Purples classes (below 20% to 50% or more), clearly different in lightness, kept identical in the night theme so that "darker" never changes meaning, and we label every cell with its class (<20, ∼25, ∼35, ∼45 or ≥50), so the class can be read without comparing colours. The colour shows the pattern at a glance; the exact value is in the tooltip and the table. This replaces the first version (seven very similar purples, reversed at night, with dots), which was hard to read.
+
+## The map
+
+The map uses the Equal Earth projection, which keeps country areas true. Guest numbers are very skewed, so its single blue hue has five classes, one per power of ten (1 to 9 up to 10,000 or more), darker meaning more; grey means no guests.
 
 ## Prototype and how it answers the questions
 
@@ -212,7 +218,7 @@ Both screens share one frame (Figures 1 and 2): title, four key figures, a filte
 
 ## Figures
 
-![Wireframe of the main screen: header, four KPI boxes, a large line chart, a calendar heatmap with the percentage written in each cell and a smaller line chart, and a filter panel on the right.](<Part 4 - Chart Selection and Encoding/images/lowfi_main_screen.png>)
+![Wireframe of the main screen: header, four KPI boxes, a large line chart, a calendar heatmap with the class written in each cell and a smaller line chart, and a filter panel on the right.](<Part 4 - Chart Selection and Encoding/images/lowfi_main_screen.png>)
 
 *Figure 1. Our main screen layout at 1536 × 864 pixels.*
 
@@ -256,7 +262,7 @@ Interaction lets Natalia choose what to see, but every action has a cognitive co
 
 The hotel and year filters (I1, I2) have the objective of comparing one destination or one season at a time; the trigger is a radio button or a list, and the action updates every key figure and chart of the screen. The link to the other screen carries them (I3), so Natalia does not have to remember and repeat her choice, and a reset button (I4) is always visible as a safe way back. The year labels name the partial years, "2015 (Jul–Dec)" and "2017 (Jan–Aug)", so they are not compared with 2016 by mistake.
 
-On the main screen, the linked month (I5) relates guests, cancellations and price of the same month (Q1, Q5, Q7): pointing at a month, or reaching it with the arrow keys, marks it in the three charts with a rule or an outline and writes its values in the filter panel. On the detail screen, selecting a country (I7) follows one market through Q2, Q3, Q4 and Q6: a click on a dot, ridge, box or country, the list, or Previous and Next highlight it in every chart and key figure, and a second click or "No country" clears it. Both screens open with no month or country selected, so the overview comes first.
+On the main screen, the linked month (I5) relates guests, cancellations and price of the same month (Q1, Q5, Q7): pointing at a month, or reaching it with the arrow keys, marks it in the three charts with a rule or an outline and writes its values in the filter panel. On the detail screen, selecting a country (I7) follows one market through Q2, Q3, Q4 and Q6: a click on a dot, ridge, box or country of the map, on a country's name or anywhere on its row, the list, or Previous and Next highlight it in every chart and key figure, and a second click or "No country" clears it. Both screens open with no month or country selected, so the overview comes first.
 
 ## Interactions inside each chart
 
@@ -296,9 +302,9 @@ Open the folder `Part 6 - Implementation and Delivery/dashboard/` and double-cli
 
 ## What was built
 
-The two screens planned in Parts 4 and 5 for Natalia. The main screen (Figures 1 to 3) shows guests, cancellations and price per month: two line charts and a calendar heatmap that share the same months. The detail screen (Figures 4 and 5) shows where the guests come from (a dumbbell chart, or a map in the same box), when each market travels (a ridgeline) and how long each market stays and how early it books (two box plots). Both screens fit one 16:9 screen, use the Okabe–Ito colours, which stay distinct with Natalia's deuteranopia, and have a night mode.
+The two screens planned in Parts 4 and 5 for Natalia. The main screen (Figures 1 to 3) shows guests, cancellations and price per month: two line charts and a calendar heatmap that share the same months. The detail screen (Figures 4 and 5) shows where the guests come from (a dumbbell chart, or a map in the same box), when each market travels (a ridgeline, with Other as the last row) and how long each market stays and how early it books (two box plots). Both screens fit one 16:9 screen, use the Okabe–Ito colours, which stay distinct with Natalia's deuteranopia, and have a night mode.
 
-After the teacher's feedback on our first delivery we changed two charts. The heatmap now uses five classes of one hue, darker meaning more, kept the same in the night mode, and writes the percentage in each cell; before, it had seven very similar purples, reversed at night, with dots. The animated bubble chart was replaced by a static ridgeline, so the dashboard has no animation.
+After the teacher's feedback on our first delivery we changed two charts. The heatmap now uses five classes of one hue, darker meaning more, kept the same in the night mode, and labels each cell with its class (<20, ∼25, ∼35, ∼45 or ≥50); before, it had seven very similar purples, reversed at night, with dots. The animated bubble chart was replaced by a static ridgeline, so the dashboard has no animation.
 
 ## Implementation decisions
 
@@ -310,7 +316,7 @@ All eleven interactions of Part 5 were built: filters with reset, filters kept b
 
 ## Accessibility and review
 
-Every chart can be used with the keyboard, has a text alternative and a data table, and never shows a value by colour alone: line styles and labels for the hotels, the numbers in the heatmap, and the stripes, outline and bold name of the selected country. `code/build_dashboard.ipynb` checks every chart against the DRACO hard rules and compares every value Vega draws with pandas for all filter combinations; `code/browser_checks.ipynb` opens both screens in a browser, in both themes and at 200 % zoom, and runs 132 checks of interactions, keyboard use, text alternatives, contrast and layout, all passed; `code/final_review.ipynb` reviews the course checklists and takes the screenshots. Two limitations remain: the heatmap and the map still show their values by colour, with the numbers available, and no chart of the detail screen reaches 40 % of its area. No real screen reader was used. In the data, 26.8 % of the rows repeat an earlier row and are kept, because without a booking identifier they cannot be told apart from separate reservations, so the key figures say "duplicates included".
+Every chart can be used with the keyboard, has a text alternative and a data table, and never shows a value by colour alone: line styles and labels for the hotels, the class labels in the heatmap, and the stripes, outline and bold name of the selected country. `code/build_dashboard.ipynb` checks every chart against the DRACO hard rules and compares every value Vega draws with pandas for all filter combinations; `code/browser_checks.ipynb` opens both screens in a browser, in both themes and at 200 % zoom, and runs 137 checks of interactions, keyboard use, text alternatives, contrast and layout, all passed; `code/final_review.ipynb` reviews the course checklists and takes the screenshots. Two limitations remain: the heatmap and the map still show their values by colour, with the numbers available, and no chart of the detail screen reaches 40 % of its area. No real screen reader was used. In the data, 26.8 % of the rows repeat an earlier row and are kept, because without a booking identifier they cannot be told apart from separate reservations, so the key figures say "duplicates included".
 
 ## Use of AI
 
@@ -318,7 +324,7 @@ The code of the notebooks and of the dashboard pages was written with Claude, be
 
 ## Figures
 
-![Main screen: dark header band with the title, screen links and Night mode button, four key figures, a large line chart of guests per month for both hotels, a calendar heatmap of cancellations with the percentage written in each cell, a line chart of price, and the filter panel on the right.](<Part 6 - Implementation and Delivery/images/main_screen.png>)
+![Main screen: dark header band with the title, screen links and Night mode button, four key figures, a large line chart of guests per month for both hotels, a calendar heatmap of cancellations with the class written in each cell, a line chart of price, and the filter panel on the right.](<Part 6 - Implementation and Delivery/images/main_screen.png>)
 
 *Figure 1. Main screen at first load, both hotels and all years, 1536 × 864 px. Source: dashboard/index.html; screenshot: final_review.ipynb.*
 
@@ -326,11 +332,11 @@ The code of the notebooks and of the dashboard pages was written with Claude, be
 
 *Figure 2. Main screen used with the keyboard, with the focus ring, the value box and the linked month. Source: as Figure 1.*
 
-![Main screen in night mode: dark page and chart boxes, the City Hotel line in sky blue and the Resort Hotel line in orange, the heatmap with the same five purple classes and its numbers, and the filter panel.](<Part 6 - Implementation and Delivery/images/main_screen_night.png>)
+![Main screen in night mode: dark page and chart boxes, the City Hotel line in sky blue and the Resort Hotel line in orange, the heatmap with the same five purple classes and their labels, and the filter panel.](<Part 6 - Implementation and Delivery/images/main_screen_night.png>)
 
 *Figure 3. Main screen in night mode. Source: as Figure 1.*
 
-![Detail screen at first load: four key figures, the dumbbell chart of the ten largest markets with Chart, Map and Table buttons, the ridgeline with one row per market from January to December, the two box plots of nights and days booked ahead, and the filter panel with no country selected.](<Part 6 - Implementation and Delivery/images/detail_screen.png>)
+![Detail screen at first load: four key figures, the dumbbell chart of the ten largest markets with Chart, Map and Table buttons, the ridgeline with one row per market from January to December and Other last, the two box plots of nights and days booked ahead, and the filter panel with no country selected.](<Part 6 - Implementation and Delivery/images/detail_screen.png>)
 
 *Figure 4. Detail screen at first load, with no country selected. Source: dashboard/detail.html; screenshot: final_review.ipynb.*
 
@@ -392,7 +398,7 @@ Every decision of the group, and every deviation from these documents, was writt
 
 - Python with pandas, matplotlib, Vega-Altair 6.2, vl-convert and Playwright (checks in a headless browser).
 - Vega 6.2.0, Vega-Lite 6.4.1 and vega-embed 7.1.0, copied in `Part 6 - Implementation and Delivery/dashboard/lib/` with their BSD-3-Clause licences.
-- Patterns reused as inspiration: the WAI-ARIA select-only combobox (country list), an SVG overlay for the keyboard focus ring, and the DRACO hard rules, checked by our own code.
+- Patterns reused as inspiration: the WAI-ARIA select-only combobox (country list), an SVG overlay for the keyboard focus ring, and the DRACO hard rules (draco-core v0.0.6, UW Interactive Data Lab, Dominik Moritz et al., 2019), checked by our own code.
 
 ## Use of AI
 

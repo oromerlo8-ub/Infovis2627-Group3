@@ -29,6 +29,6 @@ Data tables,"C9 table (Resort Hotel, 2017) = pandas share of each market in each
 Data tables,"map table (Resort Hotel, 2017) = pandas guests of every country with guests",True,84 countries
 Text alternatives,"map (Resort Hotel, 2017): long text present",True,"Resort Hotel (Algarve), 2017 (January to August only). 84 countries have guests."
 Fill pattern,"the selected country (Resort Hotel, 2017, United Kingdom) has a green box with white stripes in C7 and C8, and an outline on the map",True,"{'boxes': ['url(#pattern-selected)', 'url(#pattern-selected)'], 'map_outline': 1}"
-Colour is not the only code,"the heatmap writes the % cancelled in each of its 52 cells (equal to pandas), with no dots, and its subtitle says darker = more",True,"['67', '23', '50', '26', '44', '35']"
-Colour is not the only code,the heatmap uses 5 classes of one hue (ColorBrewer Purples),True,"['#54278F', '#756BB1', '#9E9AC8', '#BCBDDC', '#DADAEB']"
-Colour is not the only code,"in the night mode the heatmap keeps the same colours, so darker still means more",True,"['#54278F', '#756BB1', '#9E9AC8', '#BCBDDC', '#DADAEB']"
+Colour is not the only code,"the heatmap writes the class of the % cancelled (<20, ∼25, ∼35, ∼45, ≥50) in each of its 52 cells (from pandas), with no dots, and its subtitle says darker = more",True,"['≥50', '∼25', '∼45', '∼25', '∼45', '∼35']"
+Colour is not the only code,the heatmap uses 5 classes of one hue (ColorBrewer Purples),True,"['#4A1486', '#6A51A3', '#807DBA', '#9E9AC8', '#BCBDDC']"
+Colour is not the only code,"in the night mode the heatmap keeps the same colours, so darker still means more",True,"['#4A1486', '#6A51A3', '#807DBA', '#9E9AC8', '#BCBDDC']"

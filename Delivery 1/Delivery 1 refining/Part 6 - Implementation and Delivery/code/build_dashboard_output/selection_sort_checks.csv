@@ -20,10 +20,10 @@ C8,France selected: 1 green box and 1 band,True
 C4,Other selected: 2 outlined dots and 1 band,True
 C7,Other selected: 1 green box and 1 band,True
 C8,Other selected: 1 green box and 1 band,True
-C9,"no country selected: 10 ridges (the top 10, not Other) of 12 points, no green",True
-C9,"order ""guests"": the markets from top to bottom by guests (not Other)",True
-C9,"order ""alphabetical"": the markets from A to Z",True
-C9,"Brazil selected: 11 ridges, Brazil first and green",True
-C9,"France selected: its ridge green with a dark outline, 10 ridges",True
-C9,Resort Hotel 2015: 10 ridges of 6 points (July to December),True
+C9,"no country selected: 11 ridges (the top 10 and Other) of 12 points, no green",True
+C9,"order ""guests"": the markets from top to bottom by guests, Other last",True
+C9,"order ""alphabetical"": the markets from A to Z, Other last",True
+C9,"Brazil selected: 12 ridges, Brazil first and green",True
+C9,"France selected: its ridge green with a dark outline, 11 ridges",True
+C9,Resort Hotel 2015: 11 ridges of 6 points (July to December),True
 C5,France selected: one country outlined in green,True
