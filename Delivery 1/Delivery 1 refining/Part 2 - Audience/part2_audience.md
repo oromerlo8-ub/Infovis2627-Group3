@@ -10,7 +10,7 @@ We designed the dashboard for the analysts of a regional tourism observatory, a 
 
 Natalia (Figure 1) is a tourism analyst who advises the board on when and where to promote Lisbon and the Algarve. Her goal is to decide which markets the next campaign should reach and when it should start. What keeps her up at night is presenting a recommendation that turns out to be wrong because a partial year or a cancelled booking distorted a figure.
 
-Scenario: in the first days of each month, Natalia sits at her desk to prepare the report. She opens the dashboard, reads the four key figures and follows the two hotels through the seasons to see where their busiest months coincide and where they differ. Because she has deuteranopia, the labels and different line styles help her keep track of each hotel. She then opens the detail screen to see which markets explain the season, how long they stay and how early they book. The scenario ends when she has written whom the next campaign should reach and when it should begin.
+Scenario: in the first days of each month, Natalia sits at her desk to prepare the report. She opens the dashboard, reads the four key figures and follows the two hotels through the seasons to see where their busiest months coincide and where they differ. Because she has deuteranopia, the labels and different line styles help her keep track of each hotel. She then opens the detail screen to see which markets fill each hotel, how long they stay and how early they book. The scenario ends when she has written whom the next campaign should reach and when it should begin.
 
 | Persona card | Natalia, 47, tourism analyst |
 |---|---|
@@ -29,10 +29,9 @@ Scenario: in the first days of each month, Natalia sits at her desk to prepare t
 |---|---|---|
 | Q1 | When does each hotel receive the most guests? | Main |
 | Q2 | Where do guests come from, and how does the mix differ between hotels? | Detail |
-| Q3 | When do guests from each market travel? | Detail |
-| Q4 | How long do guests from each market stay? | Detail |
-| Q5 | What share of bookings is cancelled, and which months and markets see the greatest losses? | Main |
-| Q6 | How far ahead do guests from each market book? | Detail |
-| Q7 | How does the nightly rate change through the year at each hotel? | Main |
+| Q3 | How long do guests from each market stay? | Detail |
+| Q4 | What share of bookings is cancelled, and which months and markets see the greatest losses? | Main |
+| Q5 | How far ahead do guests from each market book? | Detail |
+| Q6 | How does the nightly rate change through the year at each hotel? | Main |
 
 *Use of AI in this part: Claude (Anthropic) proposed options for the persona and the questions and drafted the text; the group chose the persona and the questions, and reviewed and edited the text.*

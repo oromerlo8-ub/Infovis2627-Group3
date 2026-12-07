@@ -22,10 +22,10 @@ Keyboard: series,"Alt + down arrow in the heatmap goes to the Resort Hotel, same
 Keyboard: I1 filter,down arrow in the hotel group chooses the City Hotel and updates the KPIs,True,"46,082"
 Keyboard: I2 filter,down arrow on the year list chooses 2015,True,City Hotel (Lisbon) · 2015 (July to December only)
 Keyboard: I4 reset,Enter on Reset brings back both hotels and all years,True,"Filters reset: Both hotels, All years (July 2015 to August 2017)."
-Keyboard: I11 night mode,"Enter on ""Night mode"" turns the page dark",True,dark
+Keyboard: I10 night mode,"Enter on ""Night mode"" turns the page dark",True,dark
 Keyboard: visible focus,in the night mode the chart focus ring is still white and blue (3:1 on both backgrounds),True,"['#FFFFFF', '#0066CC']"
 Reduced motion,"with prefers-reduced-motion, transitions last 0.01 ms or less",True,1e-05s
-Keyboard: Tab,"detail screen Tab order: links, night mode, Chart/Map switch, Table, C4, Table, C9, Table, C7, C8, filters, list, Next, sort, notes",True,"['a', 'a', 'link-other-screen', 'a', 'a', 'theme-toggle', 'view-chart', 'button', 'c4', 'button', 'c9', 'button', 'c7', 'c8', 'hotel-both', 'year', 'reset-filte"
+Keyboard: Tab,"detail screen Tab order: links, night mode, Table, C4, Table, map, Table, C6, C7, filters, list, Next, sort, notes",True,"['a', 'a', 'link-other-screen', 'a', 'a', 'theme-toggle', 'button', 'c4', 'button', 'c5', 'button', 'c6', 'c7', 'hotel-both', 'year', 'reset-filters', 'country-"
 Keyboard: visible focus,every control of the detail screen shows a 3 px solid focus outline,True,['solid 3px']
 Keyboard: chart,"Tab enters C4 on its first dot (Portugal, City Hotel)",True,"Portugal, City Hotel: 21.0 % of the guests of the hotel (18,808 guests)"
 Keyboard: announcement,on entering C4 the live region also says how to move and that Enter selects or clears,True,down arrow: change hotel; Enter: select or clear this country; Escape: hide the value box.
@@ -34,14 +34,11 @@ Keyboard: announcement,"the live region says hotel, position and value",True,"Ho
 Keyboard: I7 select a country,Enter selects United Kingdom everywhere and the focus stays on its dot,True,"('United Kingdom', 'United Kingdom, City Hotel: 8.')"
 Keyboard: series,"Alt + down arrow goes to the Resort Hotel dot, same country",True,"United Kingdom, Resort Hotel: 20.6 % of the guests of the hotel (11,676 guests)"
 Keyboard: I7 select a country,Enter again on the selected country clears it,True,No country selected.
-Keyboard: chart,"Tab enters C9 on the first month of the first market (Portugal, January)",True,"Portugal, January: 6.7 % of its guests a"
-Keyboard: chart,"C9: right arrow goes to the next month of the same market, announced with its position",True,"Country: Portugal. Month 2 of 12: Portugal, February: 8.6 % of its guests arrive"
-Keyboard: series,"C9: Alt + down arrow goes to the market below, same month (United Kingdom, February)",True,"United Kingdom, February: 6.6 % of its g"
-Keyboard: chart,after C9 comes the Table button of the box plots,True,"{'id': '', 'tag': 'button', 'label': 'Table', 'chart': None, 'announced': '', 'ring_shapes': 0, 'rings_elsewhere': 0, 'outline': 'solid 3px', 'value_box': '', '"
-Keyboard: chart,C7: down arrow goes to the second box (United Kingdom),True,"United Kingdom: nights per stay, median 4, middle half 3 to 7, most stays 0 to 13"
-Keyboard: chart,"Tab goes from C7 to C8, on its first box",True,"Portugal: days booked in advance, median 13, middle half 2 to 69, most stays 0 to 169"
-Keyboard: I8 switch,"right arrow on the switch shows the map; Tab reaches it after its Table button, on the country with most guests",True,"Portugal: 37,655 guests"
+Keyboard: chart,Tab enters the map on the country with most guests (Portugal),True,"Portugal: 37,655 guests"
 Keyboard: chart,right arrow on the map goes to the second country by guests (United Kingdom),True,"United Kingdom: 19,246 guests"
+Keyboard: chart,after the map comes the Table button of the box plots,True,"{'id': '', 'tag': 'button', 'label': 'Table', 'chart': None, 'announced': '', 'ring_shapes': 0, 'rings_elsewhere': 0, 'outline': 'solid 3px', 'value_box': '', '"
+Keyboard: chart,C6: down arrow goes to the second box (United Kingdom),True,"United Kingdom: nights per stay, median 4, middle half 3 to 7, most stays 0 to 13"
+Keyboard: chart,"Tab goes from C6 to C7, on its first box",True,"Portugal: days booked in advance, median 13, middle half 2 to 69, most stays 0 to 169"
 Keyboard: country list,"Enter opens the list, typing ""br"" goes to Brazil, Enter chooses it and the focus stays on the list",True,"(['true', True], 'Brazil', 'Brazil')"
 Keyboard: country list,Escape closes the list without changing the country,True,Brazil
 Keyboard: I7 Previous / Next,Enter on Next with no country selected selects the first country (Portugal),True,Portugal

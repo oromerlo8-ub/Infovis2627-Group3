@@ -24,7 +24,7 @@ light,index.html,page text,In which months do the city and the reso,17.0,17.4043
 light,index.html,page text,Guests of bookings that were not cancell,16.0,9.739769120526205,False,4.5,True
 light,index.html,page text,Table,16.0,5.185446345779855,False,4.5,True
 light,index.html,page text,In which months are most bookings cancel,17.0,17.40432753274219,False,4.5,True
-light,index.html,page text,% of each month's bookings cancelled (cl,16.0,9.739769120526205,False,4.5,True
+light,index.html,page text,"% of each month's bookings cancelled, du",16.0,9.739769120526205,False,4.5,True
 light,index.html,page text,Table,16.0,5.185446345779855,False,4.5,True
 light,index.html,page text,How does the price per night change thro,17.0,17.40432753274219,False,4.5,True
 light,index.html,page text,Stays with a price; currency assumed to ,16.0,9.739769120526205,False,4.5,True
@@ -40,9 +40,9 @@ light,index.html,page text,Both hotels · All years (July 2015 to Au,16.0,14.152
 light,index.html,page text,Reset filters,16.0,17.40432753274219,False,4.5,True
 light,index.html,page text,Selected month,16.0,17.40432753274219,False,4.5,True
 light,index.html,page text,Point at a month in a chart to see its g,16.0,17.40432753274219,False,4.5,True
-light,index.html,page text,"Source: Antonio, de Almeida and Nunes (2",16.0,7.919847108746558,False,4.5,True
+light,index.html,page text,"Source: Antonio et al. (2019), Data in B",16.0,7.919847108746558,False,4.5,True
 light,index.html,page text,Data in Brief,16.0,7.919847108746558,False,4.5,True
-light,index.html,page text,Notes about the data,16.0,4.216521124985993,False,4.5,False
+light,index.html,page text,Notes about the data,16.0,5.776370752331044,False,4.5,True
 light,detail.html,page text,Skip to the charts,16.0,17.40432753274219,False,4.5,True
 light,detail.html,page text,Skip to the filters,16.0,17.40432753274219,False,4.5,True
 light,detail.html,page text,Hotel guests in Lisbon and the Algarve,22.0,13.963601718665368,False,4.5,True
@@ -66,11 +66,9 @@ light,detail.html,page text,37.1 %,26.0,17.40432753274219,True,3.0,True
 light,detail.html,page text,duplicates included,16.0,9.739769120526205,False,4.5,True
 light,detail.html,page text,Which countries do the guests come from?,17.0,17.40432753274219,False,4.5,True
 light,detail.html,page text,"Top 10 countries by guests, and Other: s",16.0,9.739769120526205,False,4.5,True
-light,detail.html,page text,Chart,16.0,5.185446345779855,False,4.5,True
-light,detail.html,page text,Map,16.0,5.185446345779855,False,4.5,True
 light,detail.html,page text,Table,16.0,5.185446345779855,False,4.5,True
-light,detail.html,page text,When does each market travel?,17.0,17.40432753274219,False,4.5,True
-light,detail.html,page text,Top 10 countries and Other; height: % of,16.0,9.739769120526205,False,4.5,True
+light,detail.html,page text,Where do the guests come from?,17.0,17.40432753274219,False,4.5,True
+light,detail.html,page text,Guests per country; grey: no guests; ver,16.0,9.739769120526205,False,4.5,True
 light,detail.html,page text,Table,16.0,5.185446345779855,False,4.5,True
 light,detail.html,page text,How long do guests from each market stay,17.0,17.40432753274219,False,4.5,True
 light,detail.html,page text,Box: middle half of the stays; thick mar,16.0,9.739769120526205,False,4.5,True
@@ -94,67 +92,65 @@ light,detail.html,page text,No country,16.0,7.919847108746558,False,4.5,True
 light,detail.html,page text,Order of the countries:,16.0,17.40432753274219,False,4.5,True
 light,detail.html,page text,By guests,16.0,17.40432753274219,False,4.5,True
 light,detail.html,page text,A to Z,16.0,17.40432753274219,False,4.5,True
-light,detail.html,page text,"Source: Antonio, de Almeida and Nunes (2",16.0,7.919847108746558,False,4.5,True
+light,detail.html,page text,"Source: Antonio et al. (2019), Data in B",16.0,7.919847108746558,False,4.5,True
 light,detail.html,page text,Data in Brief,16.0,7.919847108746558,False,4.5,True
-light,detail.html,page text,Notes about the data,16.0,4.216521124985993,False,4.5,False
-light,"detail.html (Brazil, map)",page text,Skip to the charts,16.0,17.40432753274219,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Skip to the filters,16.0,17.40432753274219,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Hotel guests in Lisbon and the Algarve,22.0,13.963601718665368,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Countries of the guests · Arrivals July ,16.0,9.442271087396326,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Main screen,16.0,13.963601718665368,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Countries of the guests,16.0,13.963601718665368,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Accessibility help,16.0,13.963601718665368,False,4.5,True
-light,"detail.html (Brazil, map)",page text,☾ Night mode,16.0,13.963601718665368,False,4.5,True
-light,"detail.html (Brazil, map)",page text,☾,16.0,13.963601718665368,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Countries of origin,16.0,9.739769120526205,False,4.5,True
-light,"detail.html (Brazil, map)",page text,165,26.0,17.40432753274219,True,3.0,True
-light,"detail.html (Brazil, map)",page text,with guests,16.0,9.739769120526205,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Largest market,16.0,9.739769120526205,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Portugal,26.0,17.40432753274219,True,3.0,True
-light,"detail.html (Brazil, map)",page text,25.8 % of guests,16.0,9.739769120526205,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Guests from Brazil,16.0,9.739769120526205,False,4.5,True
-light,"detail.html (Brazil, map)",page text,"3,000",26.0,17.40432753274219,True,3.0,True
-light,"detail.html (Brazil, map)",page text,2.1 % of all,16.0,9.739769120526205,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Brazil: cancelled,16.0,9.739769120526205,False,4.5,True
-light,"detail.html (Brazil, map)",page text,37.4 %,26.0,17.40432753274219,True,3.0,True
-light,"detail.html (Brazil, map)",page text,duplicates included,16.0,9.739769120526205,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Where do the guests come from?,17.0,17.40432753274219,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Guests per country; grey: no guests; ver,16.0,9.739769120526205,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Chart,16.0,5.185446345779855,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Map,16.0,5.185446345779855,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Table,16.0,5.185446345779855,False,4.5,True
-light,"detail.html (Brazil, map)",page text,When does each market travel?,17.0,17.40432753274219,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Top 10 countries and Other; height: % of,16.0,9.739769120526205,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Table,16.0,5.185446345779855,False,4.5,True
-light,"detail.html (Brazil, map)",page text,How long do guests from each market stay,17.0,17.40432753274219,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Box: middle half of the stays; thick mar,16.0,9.739769120526205,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Table,16.0,5.185446345779855,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Filters,18.0,17.40432753274219,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Hotel,16.0,17.40432753274219,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Both hotels,16.0,17.40432753274219,False,4.5,True
-light,"detail.html (Brazil, map)",page text,City Hotel (Lisbon),16.0,17.40432753274219,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Resort Hotel (Algarve),16.0,17.40432753274219,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Year of arrival,16.0,17.40432753274219,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Showing: Both hotels · All years (July 2,16.0,14.152246463355528,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Both hotels · All years (July 2015 to Au,16.0,14.152246463355528,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Reset filters,16.0,17.40432753274219,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Selected country,16.0,17.40432753274219,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Brazil,16.0,17.40432753274219,False,4.5,True
-light,"detail.html (Brazil, map)",page text,▾,16.0,9.739769120526205,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Brazil,16.0,17.40432753274219,False,4.5,True
-light,"detail.html (Brazil, map)",page text,"3,000 guests (2.1 %)",16.0,17.40432753274219,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Median stay: 3 nights,16.0,17.40432753274219,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Median advance: 39 days,16.0,17.40432753274219,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Cancelled: 37.4 %,16.0,17.40432753274219,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Previous,16.0,7.919847108746558,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Next,16.0,5.185446345779855,False,4.5,True
-light,"detail.html (Brazil, map)",page text,No country,16.0,5.185446345779855,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Order of the countries:,16.0,17.40432753274219,False,4.5,True
-light,"detail.html (Brazil, map)",page text,By guests,16.0,17.40432753274219,False,4.5,True
-light,"detail.html (Brazil, map)",page text,A to Z,16.0,17.40432753274219,False,4.5,True
-light,"detail.html (Brazil, map)",page text,"Source: Antonio, de Almeida and Nunes (2",16.0,7.919847108746558,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Data in Brief,16.0,7.919847108746558,False,4.5,True
-light,"detail.html (Brazil, map)",page text,Notes about the data,16.0,4.216521124985993,False,4.5,False
+light,detail.html,page text,Notes about the data,16.0,5.776370752331044,False,4.5,True
+light,detail.html (Brazil),page text,Skip to the charts,16.0,17.40432753274219,False,4.5,True
+light,detail.html (Brazil),page text,Skip to the filters,16.0,17.40432753274219,False,4.5,True
+light,detail.html (Brazil),page text,Hotel guests in Lisbon and the Algarve,22.0,13.963601718665368,False,4.5,True
+light,detail.html (Brazil),page text,Countries of the guests · Arrivals July ,16.0,9.442271087396326,False,4.5,True
+light,detail.html (Brazil),page text,Main screen,16.0,13.963601718665368,False,4.5,True
+light,detail.html (Brazil),page text,Countries of the guests,16.0,13.963601718665368,False,4.5,True
+light,detail.html (Brazil),page text,Accessibility help,16.0,13.963601718665368,False,4.5,True
+light,detail.html (Brazil),page text,☾ Night mode,16.0,13.963601718665368,False,4.5,True
+light,detail.html (Brazil),page text,☾,16.0,13.963601718665368,False,4.5,True
+light,detail.html (Brazil),page text,Countries of origin,16.0,9.739769120526205,False,4.5,True
+light,detail.html (Brazil),page text,165,26.0,17.40432753274219,True,3.0,True
+light,detail.html (Brazil),page text,with guests,16.0,9.739769120526205,False,4.5,True
+light,detail.html (Brazil),page text,Largest market,16.0,9.739769120526205,False,4.5,True
+light,detail.html (Brazil),page text,Portugal,26.0,17.40432753274219,True,3.0,True
+light,detail.html (Brazil),page text,25.8 % of guests,16.0,9.739769120526205,False,4.5,True
+light,detail.html (Brazil),page text,Guests from Brazil,16.0,9.739769120526205,False,4.5,True
+light,detail.html (Brazil),page text,"3,000",26.0,17.40432753274219,True,3.0,True
+light,detail.html (Brazil),page text,2.1 % of all,16.0,9.739769120526205,False,4.5,True
+light,detail.html (Brazil),page text,Brazil: cancelled,16.0,9.739769120526205,False,4.5,True
+light,detail.html (Brazil),page text,37.4 %,26.0,17.40432753274219,True,3.0,True
+light,detail.html (Brazil),page text,duplicates included,16.0,9.739769120526205,False,4.5,True
+light,detail.html (Brazil),page text,Which countries do the guests come from?,17.0,17.40432753274219,False,4.5,True
+light,detail.html (Brazil),page text,"Top 10 countries by guests, and Other: s",16.0,9.739769120526205,False,4.5,True
+light,detail.html (Brazil),page text,Table,16.0,5.185446345779855,False,4.5,True
+light,detail.html (Brazil),page text,Where do the guests come from?,17.0,17.40432753274219,False,4.5,True
+light,detail.html (Brazil),page text,Guests per country; grey: no guests; ver,16.0,9.739769120526205,False,4.5,True
+light,detail.html (Brazil),page text,Table,16.0,5.185446345779855,False,4.5,True
+light,detail.html (Brazil),page text,How long do guests from each market stay,17.0,17.40432753274219,False,4.5,True
+light,detail.html (Brazil),page text,Box: middle half of the stays; thick mar,16.0,9.739769120526205,False,4.5,True
+light,detail.html (Brazil),page text,Table,16.0,5.185446345779855,False,4.5,True
+light,detail.html (Brazil),page text,Filters,18.0,17.40432753274219,False,4.5,True
+light,detail.html (Brazil),page text,Hotel,16.0,17.40432753274219,False,4.5,True
+light,detail.html (Brazil),page text,Both hotels,16.0,17.40432753274219,False,4.5,True
+light,detail.html (Brazil),page text,City Hotel (Lisbon),16.0,17.40432753274219,False,4.5,True
+light,detail.html (Brazil),page text,Resort Hotel (Algarve),16.0,17.40432753274219,False,4.5,True
+light,detail.html (Brazil),page text,Year of arrival,16.0,17.40432753274219,False,4.5,True
+light,detail.html (Brazil),page text,Showing: Both hotels · All years (July 2,16.0,14.152246463355528,False,4.5,True
+light,detail.html (Brazil),page text,Both hotels · All years (July 2015 to Au,16.0,14.152246463355528,False,4.5,True
+light,detail.html (Brazil),page text,Reset filters,16.0,17.40432753274219,False,4.5,True
+light,detail.html (Brazil),page text,Selected country,16.0,17.40432753274219,False,4.5,True
+light,detail.html (Brazil),page text,Brazil,16.0,17.40432753274219,False,4.5,True
+light,detail.html (Brazil),page text,▾,16.0,9.739769120526205,False,4.5,True
+light,detail.html (Brazil),page text,Brazil,16.0,17.40432753274219,False,4.5,True
+light,detail.html (Brazil),page text,"3,000 guests (2.1 %)",16.0,17.40432753274219,False,4.5,True
+light,detail.html (Brazil),page text,Median stay: 3 nights,16.0,17.40432753274219,False,4.5,True
+light,detail.html (Brazil),page text,Median advance: 39 days,16.0,17.40432753274219,False,4.5,True
+light,detail.html (Brazil),page text,Cancelled: 37.4 %,16.0,17.40432753274219,False,4.5,True
+light,detail.html (Brazil),page text,Previous,16.0,7.919847108746558,False,4.5,True
+light,detail.html (Brazil),page text,Next,16.0,5.185446345779855,False,4.5,True
+light,detail.html (Brazil),page text,No country,16.0,5.185446345779855,False,4.5,True
+light,detail.html (Brazil),page text,Order of the countries:,16.0,17.40432753274219,False,4.5,True
+light,detail.html (Brazil),page text,By guests,16.0,17.40432753274219,False,4.5,True
+light,detail.html (Brazil),page text,A to Z,16.0,17.40432753274219,False,4.5,True
+light,detail.html (Brazil),page text,"Source: Antonio et al. (2019), Data in B",16.0,7.919847108746558,False,4.5,True
+light,detail.html (Brazil),page text,Data in Brief,16.0,7.919847108746558,False,4.5,True
+light,detail.html (Brazil),page text,Notes about the data,16.0,5.776370752331044,False,4.5,True
 light,accessibility.html,page text,"← Back to the main screen ·
     Countrie",16.0,17.40432753274219,False,4.5,True
 light,accessibility.html,page text,← Back to the main screen,16.0,5.566637067604819,False,4.5,True
@@ -248,10 +244,6 @@ light,accessibility.html,page text,Order of the countries (detail screen),16.0,1
 light,accessibility.html,page text,↑ / ↓: by number of guests or from A to ,16.0,17.40432753274219,False,4.5,True
 light,accessibility.html,page text,↑,16.0,15.27216678136665,False,4.5,True
 light,accessibility.html,page text,↓,16.0,15.27216678136665,False,4.5,True
-light,accessibility.html,page text,Chart / Map (detail screen),16.0,17.40432753274219,False,4.5,True
-light,accessibility.html,page text,← / →: shows the countries as a dumbbell,16.0,17.40432753274219,False,4.5,True
-light,accessibility.html,page text,←,16.0,15.27216678136665,False,4.5,True
-light,accessibility.html,page text,→,16.0,15.27216678136665,False,4.5,True
 light,accessibility.html,page text,Table (every chart),16.0,17.40432753274219,False,4.5,True
 light,accessibility.html,page text,Enter: shows the data table in the place,16.0,17.40432753274219,False,4.5,True
 light,accessibility.html,page text,Enter,16.0,15.27216678136665,False,4.5,True
@@ -289,7 +281,7 @@ dark,index.html,page text,In which months do the city and the reso,17.0,14.89167
 dark,index.html,page text,Guests of bookings that were not cancell,16.0,7.951122139016174,False,4.5,True
 dark,index.html,page text,Table,16.0,7.224825558123231,False,4.5,True
 dark,index.html,page text,In which months are most bookings cancel,17.0,14.89167928254765,False,4.5,True
-dark,index.html,page text,% of each month's bookings cancelled (cl,16.0,7.951122139016174,False,4.5,True
+dark,index.html,page text,"% of each month's bookings cancelled, du",16.0,7.951122139016174,False,4.5,True
 dark,index.html,page text,Table,16.0,7.224825558123231,False,4.5,True
 dark,index.html,page text,How does the price per night change thro,17.0,14.89167928254765,False,4.5,True
 dark,index.html,page text,Stays with a price; currency assumed to ,16.0,7.951122139016174,False,4.5,True
@@ -305,7 +297,7 @@ dark,index.html,page text,Both hotels · All years (July 2015 to Au,16.0,16.7340
 dark,index.html,page text,Reset filters,16.0,16.734034721106067,False,4.5,True
 dark,index.html,page text,Selected month,16.0,14.89167928254765,False,4.5,True
 dark,index.html,page text,Point at a month in a chart to see its g,16.0,14.89167928254765,False,4.5,True
-dark,index.html,page text,"Source: Antonio, de Almeida and Nunes (2",16.0,8.934811945754518,False,4.5,True
+dark,index.html,page text,"Source: Antonio et al. (2019), Data in B",16.0,8.934811945754518,False,4.5,True
 dark,index.html,page text,Data in Brief,16.0,8.934811945754518,False,4.5,True
 dark,index.html,page text,Notes about the data,16.0,8.1186600550321,False,4.5,True
 dark,detail.html,page text,Skip to the charts,16.0,16.734034721106067,False,4.5,True
@@ -331,11 +323,9 @@ dark,detail.html,page text,37.1 %,26.0,14.89167928254765,True,3.0,True
 dark,detail.html,page text,duplicates included,16.0,7.951122139016174,False,4.5,True
 dark,detail.html,page text,Which countries do the guests come from?,17.0,14.89167928254765,False,4.5,True
 dark,detail.html,page text,"Top 10 countries by guests, and Other: s",16.0,7.951122139016174,False,4.5,True
-dark,detail.html,page text,Chart,16.0,8.52991511590844,False,4.5,True
-dark,detail.html,page text,Map,16.0,7.224825558123231,False,4.5,True
 dark,detail.html,page text,Table,16.0,7.224825558123231,False,4.5,True
-dark,detail.html,page text,When does each market travel?,17.0,14.89167928254765,False,4.5,True
-dark,detail.html,page text,Top 10 countries and Other; height: % of,16.0,7.951122139016174,False,4.5,True
+dark,detail.html,page text,Where do the guests come from?,17.0,14.89167928254765,False,4.5,True
+dark,detail.html,page text,Guests per country; grey: no guests; ver,16.0,7.951122139016174,False,4.5,True
 dark,detail.html,page text,Table,16.0,7.224825558123231,False,4.5,True
 dark,detail.html,page text,How long do guests from each market stay,17.0,14.89167928254765,False,4.5,True
 dark,detail.html,page text,Box: middle half of the stays; thick mar,16.0,7.951122139016174,False,4.5,True
@@ -359,67 +349,65 @@ dark,detail.html,page text,No country,16.0,8.934811945754518,False,4.5,True
 dark,detail.html,page text,Order of the countries:,16.0,14.89167928254765,False,4.5,True
 dark,detail.html,page text,By guests,16.0,14.89167928254765,False,4.5,True
 dark,detail.html,page text,A to Z,16.0,14.89167928254765,False,4.5,True
-dark,detail.html,page text,"Source: Antonio, de Almeida and Nunes (2",16.0,8.934811945754518,False,4.5,True
+dark,detail.html,page text,"Source: Antonio et al. (2019), Data in B",16.0,8.934811945754518,False,4.5,True
 dark,detail.html,page text,Data in Brief,16.0,8.934811945754518,False,4.5,True
 dark,detail.html,page text,Notes about the data,16.0,8.1186600550321,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Skip to the charts,16.0,16.734034721106067,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Skip to the filters,16.0,16.734034721106067,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Hotel guests in Lisbon and the Algarve,22.0,15.859228444919522,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Countries of the guests · Arrivals July ,16.0,10.296194206919216,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Main screen,16.0,15.859228444919522,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Countries of the guests,16.0,15.859228444919522,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Accessibility help,16.0,15.859228444919522,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,☾ Night mode,16.0,15.859228444919522,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,☾,16.0,15.859228444919522,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Countries of origin,16.0,7.951122139016174,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,165,26.0,14.89167928254765,True,3.0,True
-dark,"detail.html (Brazil, map)",page text,with guests,16.0,7.951122139016174,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Largest market,16.0,7.951122139016174,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Portugal,26.0,14.89167928254765,True,3.0,True
-dark,"detail.html (Brazil, map)",page text,25.8 % of guests,16.0,7.951122139016174,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Guests from Brazil,16.0,7.951122139016174,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,"3,000",26.0,14.89167928254765,True,3.0,True
-dark,"detail.html (Brazil, map)",page text,2.1 % of all,16.0,7.951122139016174,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Brazil: cancelled,16.0,7.951122139016174,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,37.4 %,26.0,14.89167928254765,True,3.0,True
-dark,"detail.html (Brazil, map)",page text,duplicates included,16.0,7.951122139016174,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Where do the guests come from?,17.0,14.89167928254765,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Guests per country; grey: no guests; ver,16.0,7.951122139016174,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Chart,16.0,7.224825558123231,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Map,16.0,8.52991511590844,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Table,16.0,7.224825558123231,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,When does each market travel?,17.0,14.89167928254765,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Top 10 countries and Other; height: % of,16.0,7.951122139016174,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Table,16.0,7.224825558123231,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,How long do guests from each market stay,17.0,14.89167928254765,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Box: middle half of the stays; thick mar,16.0,7.951122139016174,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Table,16.0,7.224825558123231,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Filters,18.0,14.89167928254765,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Hotel,16.0,14.89167928254765,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Both hotels,16.0,14.89167928254765,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,City Hotel (Lisbon),16.0,14.89167928254765,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Resort Hotel (Algarve),16.0,14.89167928254765,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Year of arrival,16.0,14.89167928254765,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Showing: Both hotels · All years (July 2,16.0,16.734034721106067,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Both hotels · All years (July 2015 to Au,16.0,16.734034721106067,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Reset filters,16.0,16.734034721106067,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Selected country,16.0,14.89167928254765,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Brazil,16.0,14.89167928254765,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,▾,16.0,7.951122139016174,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Brazil,16.0,14.89167928254765,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,"3,000 guests (2.1 %)",16.0,14.89167928254765,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Median stay: 3 nights,16.0,14.89167928254765,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Median advance: 39 days,16.0,14.89167928254765,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Cancelled: 37.4 %,16.0,14.89167928254765,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Previous,16.0,8.934811945754518,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Next,16.0,7.224825558123231,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,No country,16.0,7.224825558123231,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Order of the countries:,16.0,14.89167928254765,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,By guests,16.0,14.89167928254765,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,A to Z,16.0,14.89167928254765,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,"Source: Antonio, de Almeida and Nunes (2",16.0,8.934811945754518,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Data in Brief,16.0,8.934811945754518,False,4.5,True
-dark,"detail.html (Brazil, map)",page text,Notes about the data,16.0,8.1186600550321,False,4.5,True
+dark,detail.html (Brazil),page text,Skip to the charts,16.0,16.734034721106067,False,4.5,True
+dark,detail.html (Brazil),page text,Skip to the filters,16.0,16.734034721106067,False,4.5,True
+dark,detail.html (Brazil),page text,Hotel guests in Lisbon and the Algarve,22.0,15.859228444919522,False,4.5,True
+dark,detail.html (Brazil),page text,Countries of the guests · Arrivals July ,16.0,10.296194206919216,False,4.5,True
+dark,detail.html (Brazil),page text,Main screen,16.0,15.859228444919522,False,4.5,True
+dark,detail.html (Brazil),page text,Countries of the guests,16.0,15.859228444919522,False,4.5,True
+dark,detail.html (Brazil),page text,Accessibility help,16.0,15.859228444919522,False,4.5,True
+dark,detail.html (Brazil),page text,☾ Night mode,16.0,15.859228444919522,False,4.5,True
+dark,detail.html (Brazil),page text,☾,16.0,15.859228444919522,False,4.5,True
+dark,detail.html (Brazil),page text,Countries of origin,16.0,7.951122139016174,False,4.5,True
+dark,detail.html (Brazil),page text,165,26.0,14.89167928254765,True,3.0,True
+dark,detail.html (Brazil),page text,with guests,16.0,7.951122139016174,False,4.5,True
+dark,detail.html (Brazil),page text,Largest market,16.0,7.951122139016174,False,4.5,True
+dark,detail.html (Brazil),page text,Portugal,26.0,14.89167928254765,True,3.0,True
+dark,detail.html (Brazil),page text,25.8 % of guests,16.0,7.951122139016174,False,4.5,True
+dark,detail.html (Brazil),page text,Guests from Brazil,16.0,7.951122139016174,False,4.5,True
+dark,detail.html (Brazil),page text,"3,000",26.0,14.89167928254765,True,3.0,True
+dark,detail.html (Brazil),page text,2.1 % of all,16.0,7.951122139016174,False,4.5,True
+dark,detail.html (Brazil),page text,Brazil: cancelled,16.0,7.951122139016174,False,4.5,True
+dark,detail.html (Brazil),page text,37.4 %,26.0,14.89167928254765,True,3.0,True
+dark,detail.html (Brazil),page text,duplicates included,16.0,7.951122139016174,False,4.5,True
+dark,detail.html (Brazil),page text,Which countries do the guests come from?,17.0,14.89167928254765,False,4.5,True
+dark,detail.html (Brazil),page text,"Top 10 countries by guests, and Other: s",16.0,7.951122139016174,False,4.5,True
+dark,detail.html (Brazil),page text,Table,16.0,7.224825558123231,False,4.5,True
+dark,detail.html (Brazil),page text,Where do the guests come from?,17.0,14.89167928254765,False,4.5,True
+dark,detail.html (Brazil),page text,Guests per country; grey: no guests; ver,16.0,7.951122139016174,False,4.5,True
+dark,detail.html (Brazil),page text,Table,16.0,7.224825558123231,False,4.5,True
+dark,detail.html (Brazil),page text,How long do guests from each market stay,17.0,14.89167928254765,False,4.5,True
+dark,detail.html (Brazil),page text,Box: middle half of the stays; thick mar,16.0,7.951122139016174,False,4.5,True
+dark,detail.html (Brazil),page text,Table,16.0,7.224825558123231,False,4.5,True
+dark,detail.html (Brazil),page text,Filters,18.0,14.89167928254765,False,4.5,True
+dark,detail.html (Brazil),page text,Hotel,16.0,14.89167928254765,False,4.5,True
+dark,detail.html (Brazil),page text,Both hotels,16.0,14.89167928254765,False,4.5,True
+dark,detail.html (Brazil),page text,City Hotel (Lisbon),16.0,14.89167928254765,False,4.5,True
+dark,detail.html (Brazil),page text,Resort Hotel (Algarve),16.0,14.89167928254765,False,4.5,True
+dark,detail.html (Brazil),page text,Year of arrival,16.0,14.89167928254765,False,4.5,True
+dark,detail.html (Brazil),page text,Showing: Both hotels · All years (July 2,16.0,16.734034721106067,False,4.5,True
+dark,detail.html (Brazil),page text,Both hotels · All years (July 2015 to Au,16.0,16.734034721106067,False,4.5,True
+dark,detail.html (Brazil),page text,Reset filters,16.0,16.734034721106067,False,4.5,True
+dark,detail.html (Brazil),page text,Selected country,16.0,14.89167928254765,False,4.5,True
+dark,detail.html (Brazil),page text,Brazil,16.0,14.89167928254765,False,4.5,True
+dark,detail.html (Brazil),page text,▾,16.0,7.951122139016174,False,4.5,True
+dark,detail.html (Brazil),page text,Brazil,16.0,14.89167928254765,False,4.5,True
+dark,detail.html (Brazil),page text,"3,000 guests (2.1 %)",16.0,14.89167928254765,False,4.5,True
+dark,detail.html (Brazil),page text,Median stay: 3 nights,16.0,14.89167928254765,False,4.5,True
+dark,detail.html (Brazil),page text,Median advance: 39 days,16.0,14.89167928254765,False,4.5,True
+dark,detail.html (Brazil),page text,Cancelled: 37.4 %,16.0,14.89167928254765,False,4.5,True
+dark,detail.html (Brazil),page text,Previous,16.0,8.934811945754518,False,4.5,True
+dark,detail.html (Brazil),page text,Next,16.0,7.224825558123231,False,4.5,True
+dark,detail.html (Brazil),page text,No country,16.0,7.224825558123231,False,4.5,True
+dark,detail.html (Brazil),page text,Order of the countries:,16.0,14.89167928254765,False,4.5,True
+dark,detail.html (Brazil),page text,By guests,16.0,14.89167928254765,False,4.5,True
+dark,detail.html (Brazil),page text,A to Z,16.0,14.89167928254765,False,4.5,True
+dark,detail.html (Brazil),page text,"Source: Antonio et al. (2019), Data in B",16.0,8.934811945754518,False,4.5,True
+dark,detail.html (Brazil),page text,Data in Brief,16.0,8.934811945754518,False,4.5,True
+dark,detail.html (Brazil),page text,Notes about the data,16.0,8.1186600550321,False,4.5,True
 dark,accessibility.html,page text,"← Back to the main screen ·
     Countrie",16.0,14.89167928254765,False,4.5,True
 dark,accessibility.html,page text,← Back to the main screen,16.0,7.224825558123231,False,4.5,True
@@ -513,10 +501,6 @@ dark,accessibility.html,page text,Order of the countries (detail screen),16.0,14
 dark,accessibility.html,page text,↑ / ↓: by number of guests or from A to ,16.0,14.89167928254765,False,4.5,True
 dark,accessibility.html,page text,↑,16.0,11.286032758204732,False,4.5,True
 dark,accessibility.html,page text,↓,16.0,11.286032758204732,False,4.5,True
-dark,accessibility.html,page text,Chart / Map (detail screen),16.0,14.89167928254765,False,4.5,True
-dark,accessibility.html,page text,← / →: shows the countries as a dumbbell,16.0,14.89167928254765,False,4.5,True
-dark,accessibility.html,page text,←,16.0,11.286032758204732,False,4.5,True
-dark,accessibility.html,page text,→,16.0,11.286032758204732,False,4.5,True
 dark,accessibility.html,page text,Table (every chart),16.0,14.89167928254765,False,4.5,True
 dark,accessibility.html,page text,Enter: shows the data table in the place,16.0,14.89167928254765,False,4.5,True
 dark,accessibility.html,page text,Enter,16.0,11.286032758204732,False,4.5,True

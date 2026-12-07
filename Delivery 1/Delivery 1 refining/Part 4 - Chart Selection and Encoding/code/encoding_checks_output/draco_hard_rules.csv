@@ -7,7 +7,7 @@ C1 Guests per month,no stacking with mean or median,pass (no stacking)
 C1 Guests per month,no size with nominal fields,pass (size not used)
 C1 Guests per month,shape only with point marks and at most 8 values,"pass (point marks, 2 hotels)"
 C2 Bookings cancelled per month,rect needs discrete x and y,"pass (month ordinal, row nominal)"
-C2 Bookings cancelled per month,colour of a rect with discrete x and y,pass (7 ordinal classes)
+C2 Bookings cancelled per month,colour of a rect with discrete x and y,pass (5 ordinal classes)
 C2 Bookings cancelled per month,discrete colour with 20 categories or fewer,pass (5)
 C2 Bookings cancelled per month,same field not on x and y,pass
 C2 Bookings cancelled per month,no stacking with mean or median,pass (no stacking)
@@ -33,25 +33,21 @@ C5 Map of guests,same field not on x and y,pass
 C5 Map of guests,no stacking with mean or median,pass (no stacking)
 C5 Map of guests,no size with nominal fields,pass (size not used)
 C5 Map of guests,shape only with point marks and at most 8 values,"pass (point marks, 2 hotels)"
-C9 Season of each market,discrete colour with 20 categories or fewer,pass (2)
-C9 Season of each market,same field not on x and y,pass
-C9 Season of each market,no stacking with mean or median,pass (no stacking)
-C9 Season of each market,no size with nominal fields,pass (size not used)
-C7 Nights per country,box plot: quantitative x and a discrete y,"pass (x quantitative, y nominal)"
-C7 Nights per country,no log scale with bars,pass (linear scale)
-C7 Nights per country,bar not continuous on both x and y,pass (y is nominal)
-C7 Nights per country,bars and areas include zero,pass (the scale starts at 0; the box runs from Q1 to Q3)
-C7 Nights per country,discrete colour with 20 categories or fewer,pass (2)
-C7 Nights per country,at most 50 categories on an axis (soft) / 12 nominal values (soft),"pass: 11, or 12 with a country chosen from the list, at the limit"
-C7 Nights per country,same field not on x and y,pass
-C7 Nights per country,no stacking with mean or median,pass (no stacking)
-C7 Nights per country,no size with nominal fields,pass (size not used)
-C8 Booking advance per country,box plot: quantitative x and a discrete y,"pass (x quantitative, y nominal)"
-C8 Booking advance per country,no log scale with bars,pass (linear scale)
-C8 Booking advance per country,bar not continuous on both x and y,pass (y is nominal)
-C8 Booking advance per country,bars and areas include zero,pass (the scale starts at 0; the box runs from Q1 to Q3)
-C8 Booking advance per country,discrete colour with 20 categories or fewer,pass (2)
-C8 Booking advance per country,at most 50 categories on an axis (soft) / 12 nominal values (soft),"pass: 11, or 12 with a country chosen from the list, at the limit"
-C8 Booking advance per country,same field not on x and y,pass
-C8 Booking advance per country,no stacking with mean or median,pass (no stacking)
-C8 Booking advance per country,no size with nominal fields,pass (size not used)
+C6 Nights per country,box plot: quantitative x and a discrete y,"pass (x quantitative, y nominal)"
+C6 Nights per country,no log scale with bars,pass (linear scale)
+C6 Nights per country,bar not continuous on both x and y,pass (y is nominal)
+C6 Nights per country,bars and areas include zero,pass (the scale starts at 0; the box runs from Q1 to Q3)
+C6 Nights per country,discrete colour with 20 categories or fewer,pass (2)
+C6 Nights per country,at most 50 categories on an axis (soft) / 12 nominal values (soft),"pass: 11, or 12 with a country chosen from the list, at the limit"
+C6 Nights per country,same field not on x and y,pass
+C6 Nights per country,no stacking with mean or median,pass (no stacking)
+C6 Nights per country,no size with nominal fields,pass (size not used)
+C7 Booking advance per country,box plot: quantitative x and a discrete y,"pass (x quantitative, y nominal)"
+C7 Booking advance per country,no log scale with bars,pass (linear scale)
+C7 Booking advance per country,bar not continuous on both x and y,pass (y is nominal)
+C7 Booking advance per country,bars and areas include zero,pass (the scale starts at 0; the box runs from Q1 to Q3)
+C7 Booking advance per country,discrete colour with 20 categories or fewer,pass (2)
+C7 Booking advance per country,at most 50 categories on an axis (soft) / 12 nominal values (soft),"pass: 11, or 12 with a country chosen from the list, at the limit"
+C7 Booking advance per country,same field not on x and y,pass
+C7 Booking advance per country,no stacking with mean or median,pass (no stacking)
+C7 Booking advance per country,no size with nominal fields,pass (size not used)

@@ -4,7 +4,7 @@ Group 3: Guillem Calvo, Oscar Romero, Donato Fuejo
 
 ## Field selection and scope of analysis
 
-The course approaches a visualisation with TOBOGGAN: top-down, bottom-up and again. Part 1 explored the data bottom-up and Part 2 defined the audience and its questions top-down; this part is the "again" step, where we went back to the data with Natalia's seven questions. For each question, we checked which fields could answer it and how far the evidence from two hotels would take us.
+The course approaches a visualisation with TOBOGGAN: top-down, bottom-up and again. Part 1 explored the data bottom-up and Part 2 defined the audience and its questions top-down; this part is the "again" step, where we went back to the data with Natalia's six questions. For each question, we checked which fields could answer it and how far the evidence from two hotels would take us.
 
 To see when each hotel was busiest, we needed arrival dates and guest numbers. To understand how a market travelled, we also needed the guests’ country, how long they stayed and how far ahead they booked. Together with nightly rates and cancellations, the records already covered those questions for both hotels. We could therefore leave market segment, customer type, deposit type and final reservation status out of the dashboard. A comparison across Lisbon and the Algarve as a whole would still need records from more hotels.
 

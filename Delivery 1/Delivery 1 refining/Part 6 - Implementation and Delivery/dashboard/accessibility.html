@@ -59,7 +59,7 @@
       <tbody>
         <tr><td><kbd>→</kbd> or <kbd>↓</kbd></td><td>Next point, bar or country.</td></tr>
         <tr><td><kbd>←</kbd> or <kbd>↑</kbd></td><td>Previous point, bar or country.</td></tr>
-        <tr><td><kbd>Alt</kbd> + <kbd>↓</kbd> / <kbd>Alt</kbd> + <kbd>↑</kbd></td><td>Change series, keeping the position: the other hotel in the monthly charts and in the countries chart (dumbbell), the market above or below in the season chart (ridgeline).</td></tr>
+        <tr><td><kbd>Alt</kbd> + <kbd>↓</kbd> / <kbd>Alt</kbd> + <kbd>↑</kbd></td><td>Change series, keeping the position: the other hotel in the monthly charts and in the countries chart (dumbbell).</td></tr>
         <tr><td><kbd>Home</kbd> / <kbd>End</kbd></td><td>First or last point of the series.</td></tr>
         <tr><td><kbd>Enter</kbd> / <kbd>Space</kbd></td><td>Show the box with the exact value again. On the detail screen, also select the country (press again to clear the selection).</td></tr>
         <tr><td><kbd>Esc</kbd></td><td>Hide the box with the exact value.</td></tr>
@@ -70,18 +70,17 @@
     <ul>
       <li><strong>Main screen:</strong> moving to a month in any chart marks the same month in the three charts (a
           dashed line in the line charts, a thick outline in the cancellations heatmap) and writes its values in the
-          "Selected month" box. With the mouse, point at a month. In the heatmap, each row is a hotel and a year; the
-          cell is labelled with its class of bookings cancelled (&lt;20, ∼25, ∼35, ∼45 or ≥50 %), and its colour is darker
-          the more bookings were cancelled (five classes of one colour, the same in the night mode). The exact value is
+          "Selected month" box. With the mouse, point at a month. In the heatmap, each row is a hotel and a year, and the
+          colour of a cell is darker the more bookings were cancelled (five classes of one colour, the same in the night mode). The exact value is
           in the tooltip, the value box and the table.</li>
-      <li><strong>Detail screen:</strong> no country is selected at first. Press <kbd>Enter</kbd> on a dot, a point of a
-          ridge, a box or a country of the map to select that country in every chart and in the "Selected country" box; press
+      <li><strong>Detail screen:</strong> no country is selected at first. Press <kbd>Enter</kbd> on a dot, a box or a country
+          of the map to select that country in every chart and in the "Selected country" box; press
           it again, or use the "No country" button, to clear the selection. The selected country has a light green band behind its row, a bold name,
           bigger outlined dots, a green box with white stripes (<span class="swatch" aria-hidden="true"></span>),
-          a green ridge with a dark outline, and a green outline on the map. With the mouse, click a dot, a ridge, a box,
-          a country of the map, a country name on the left or anywhere on a country's row (click it again to clear it). In the season chart (ridgeline) each row
-          is a market (Other, all the smaller markets together, is the last row) and the height of its ridge is the
-          share of its guests of the year who arrive each month. Any
+          and a green outline on the map. With the mouse, click a dot, a box,
+          a country of the map, a country name on the left or anywhere on a country's row (click it again to clear it). In the dumbbell and the box plots, Other (all the
+          smaller markets together) is the last row. The map shows the guests of every country in five classes of one
+          blue, darker meaning more guests, and grey for no guests. Any
           other country with at least 20 stays can be chosen in the "Selected country" list; it then appears at the
           top of the country rows of every chart. Nothing on the dashboard moves by itself: there is no animation.</li>
     </ul>
@@ -97,8 +96,7 @@
         <tr><td>Selected country list (detail screen)</td><td><kbd>Enter</kbd>, <kbd>Space</kbd> or <kbd>↓</kbd> opens the list; <kbd>↑</kbd> / <kbd>↓</kbd> or the first letters of a name move in it; <kbd>Enter</kbd> chooses and <kbd>Escape</kbd> closes it. It has no country, the top 10 countries and Other, and the other countries with at least 20 stays.</td></tr>
         <tr><td>Previous / Next (detail screen)</td><td><kbd>Enter</kbd>: the country before or after in the order of the rows. They are disabled at the first and last country.</td></tr>
         <tr><td>No country (detail screen)</td><td><kbd>Enter</kbd>: clears the selection, so no country is highlighted.</td></tr>
-        <tr><td>Order of the countries (detail screen)</td><td><kbd>↑</kbd> / <kbd>↓</kbd>: by number of guests or from A to Z, in the four country charts; "Other" is always last.</td></tr>
-        <tr><td>Chart / Map (detail screen)</td><td><kbd>←</kbd> / <kbd>→</kbd>: shows the countries as a dumbbell chart or as a world map, in the same place.</td></tr>
+        <tr><td>Order of the countries (detail screen)</td><td><kbd>↑</kbd> / <kbd>↓</kbd>: by number of guests or from A to Z, in the dumbbell and the two box plots; "Other" is always last.</td></tr>
         <tr><td>Table (every chart)</td><td><kbd>Enter</kbd>: shows the data table in the place of the chart, or the chart again.</td></tr>
         <tr><td>Night mode (header)</td><td><kbd>Enter</kbd>: dark background and lighter colours; the choice is remembered in this browser. Without a choice, the page follows the setting of your system.</td></tr>
         <tr><td>Notes about the data (footer)</td><td><kbd>Enter</kbd>: opens the notes (source, duplicated rows, currency); <kbd>Esc</kbd> closes them.</td></tr>

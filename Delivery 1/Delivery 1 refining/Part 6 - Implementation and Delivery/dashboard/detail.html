@@ -65,7 +65,7 @@
       <section id="charts" aria-labelledby="charts-heading" tabindex="-1" class="chart-section">
         <h2 id="charts-heading" class="sr-only">Charts</h2>
         <div class="chart-grid detail-screen">
-          <!-- C4 (dumbbell) and C5 (map) share this card: the switch shows one of them (cognitive accessibility: 3 charts at once) -->
+          <!-- C4 (dumbbell) and C5 (map) side by side: the same guests per country, ranked and on the world map -->
           <figure class="chart" aria-labelledby="c4-title" aria-describedby="c4-description">
             <div class="card-head">
               <div>
@@ -73,61 +73,54 @@
                 <p class="chart-subtitle" id="c4-subtitle">Top 10 countries by guests, and Other: share of each hotel's guests</p>
               </div>
               <div class="card-tools">
-                <fieldset class="segmented">
-                  <legend class="sr-only">Show the countries as</legend>
-                  <input type="radio" id="view-chart" name="country-view" value="c4" checked><label for="view-chart">Chart</label>
-                  <input type="radio" id="view-map" name="country-view" value="c5"><label for="view-map">Map</label>
-                </fieldset>
                 <button type="button" class="tool-button table-toggle" data-charts="c4" aria-pressed="false" aria-controls="c4-table">Table</button>
               </div>
             </div>
             <div class="chart-body">
               <div id="c4" class="chart-container"></div>
               <div id="c4-table" class="table-view" hidden></div>
-              <div id="c5" class="chart-container" hidden></div>
-              <div id="c5-table" class="table-view" hidden></div>
             </div>
-            <figcaption id="c4-description" class="sr-only"><span id="c4-short">Dumbbell chart of the share of guests from each of the ten main countries and Other, one dot per hotel, with the selected country highlighted.</span> <span id="c4-long"></span> <span id="c5-short"></span> <span id="c5-long"></span></figcaption>
+            <figcaption id="c4-description" class="sr-only"><span id="c4-short">Dumbbell chart of the share of guests from each of the ten main countries and Other, one dot per hotel, with the selected country highlighted.</span> <span id="c4-long"></span></figcaption>
           </figure>
-          <figure class="chart" aria-labelledby="c9-title" aria-describedby="c9-description">
+          <figure class="chart" aria-labelledby="c5-title" aria-describedby="c5-description">
             <div class="card-head">
               <div>
-                <h3 id="c9-title">When does each market travel?</h3>
-                <p class="chart-subtitle" id="c9-subtitle">Top 10 countries and Other; height: % of the market's guests of the year arriving each month</p>
+                <h3 id="c5-title">Where do the guests come from?</h3>
+                <p class="chart-subtitle" id="c5-subtitle">Guests per country; grey: no guests; very small countries are not drawn</p>
               </div>
               <div class="card-tools">
-                <button type="button" class="tool-button table-toggle" data-charts="c9" aria-pressed="false" aria-controls="c9-table">Table</button>
+                <button type="button" class="tool-button table-toggle" data-charts="c5" aria-pressed="false" aria-controls="c5-table">Table</button>
               </div>
             </div>
             <div class="chart-body">
-              <div id="c9" class="chart-container"></div>
-              <div id="c9-table" class="table-view" hidden></div>
+              <div id="c5" class="chart-container"></div>
+              <div id="c5-table" class="table-view" hidden></div>
             </div>
-            <figcaption id="c9-description" class="sr-only"><span id="c9-short">Ridgeline chart: one row per country, January to December, the height of each ridge is the share of the country's guests of the year who arrive in each month.</span> <span id="c9-long"></span></figcaption>
+            <figcaption id="c5-description" class="sr-only"><span id="c5-short">World map of the number of guests from each country, in five classes.</span> <span id="c5-long"></span></figcaption>
           </figure>
-          <figure class="chart chart-wide" aria-labelledby="c78-title" aria-describedby="c78-description">
+          <figure class="chart chart-wide" aria-labelledby="c67-title" aria-describedby="c67-description">
             <div class="card-head">
               <div>
-                <h3 id="c78-title">How long do guests from each market stay, and how far ahead do they book?</h3>
+                <h3 id="c67-title">How long do guests from each market stay, and how far ahead do they book?</h3>
                 <p class="chart-subtitle">Box: middle half of the stays; thick mark: median; line: most stays</p>
               </div>
               <div class="card-tools">
-                <button type="button" class="tool-button table-toggle" data-charts="c7 c8" aria-pressed="false" aria-controls="c7-table c8-table">Table</button>
+                <button type="button" class="tool-button table-toggle" data-charts="c6 c7" aria-pressed="false" aria-controls="c6-table c7-table">Table</button>
               </div>
             </div>
             <div class="chart-body split">
               <div class="chart-slot">
-                <h4 class="sr-only" id="c7-title">Nights per stay</h4>
+                <h4 class="sr-only" id="c6-title">Nights per stay</h4>
+                <div id="c6" class="chart-container"></div>
+                <div id="c6-table" class="table-view" hidden></div>
+              </div>
+              <div class="chart-slot">
+                <h4 class="sr-only" id="c7-title">Days booked in advance</h4>
                 <div id="c7" class="chart-container"></div>
                 <div id="c7-table" class="table-view" hidden></div>
               </div>
-              <div class="chart-slot">
-                <h4 class="sr-only" id="c8-title">Days booked in advance</h4>
-                <div id="c8" class="chart-container"></div>
-                <div id="c8-table" class="table-view" hidden></div>
-              </div>
             </div>
-            <figcaption id="c78-description" class="sr-only"><span id="c7-short">Box plot of the nights per stay for each country, with the selected country highlighted.</span> <span id="c7-long"></span> <span id="c8-short">Box plot of the days between booking and arrival for each country, with the selected country highlighted.</span> <span id="c8-long"></span></figcaption>
+            <figcaption id="c67-description" class="sr-only"><span id="c6-short">Box plot of the nights per stay for each country, with the selected country highlighted.</span> <span id="c6-long"></span> <span id="c7-short">Box plot of the days between booking and arrival for each country, with the selected country highlighted.</span> <span id="c7-long"></span></figcaption>
           </figure>
         </div>
       </section>
@@ -182,7 +175,7 @@
     <div id="announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
 
     <footer class="site-footer">
-      <p>Source: Antonio, de Almeida and Nunes (2019), <i>Data in Brief</i> 22 · Made by Group 3 (Guillem Calvo, Oscar Romero, Donato Fuejo), Presentation and Visualization, 26 Nov 2026</p>
+      <p>Source: Antonio et al. (2019), <i>Data in Brief</i> 22 · Made by Group 3 (Guillem Calvo, Oscar Romero, Donato Fuejo), Presentation and Visualization, Mireia Ribera, 17 Dec 2026</p>
       <button type="button" class="link-button" id="open-notes" aria-haspopup="dialog">Notes about the data</button>
     </footer>
   </div>
@@ -203,7 +196,7 @@
   <script src="lib/vega-embed-7.1.0.min.js"></script>
   <script src="dashboard.js"></script>
   <script>
-    startDashboard(['c4', 'c5', 'c9', 'c7', 'c8']);
+    startDashboard(['c4', 'c5', 'c6', 'c7']);
   </script>
 </body>
 </html>

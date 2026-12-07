@@ -5,9 +5,9 @@
 
 // ── State of the dashboard ────────────────────────────────────────────────────
 // Filters (I1, I2); on the main screen the linked month (I5); on the detail screen the selected country (I7),
-// the sort order (I9) and the view of the first card (dumbbell or map). The dashboard has no animation.
+// the sort order (I8) and the view of the first card (dumbbell or map). The dashboard has no animation.
 const STATE = { hotel: 'Both', year: 'All', country: null, sort: 'guests', month: null, view: 'c4' };   // country: null = none
-const VIEWS = {};          // Vega view of each chart, by chart name (c1 ... c9)
+const VIEWS = {};          // Vega view of each chart, by chart name (c1 ... c8)
 const CHARTS = [];         // the charts of this page
 
 const HOTEL_LABELS = {
@@ -185,7 +185,7 @@ function updateKpis() {
   setText('kpi-country-cancel-context', 'duplicates included');
 }
 
-// ── Interactions (Part 5: I1 to I11) ─────────────────────────────────────────
+// ── Interactions (Part 5: I1 to I10) ─────────────────────────────────────────
 
 const DEFAULT_STATE = { hotel: 'Both', year: 'All', country: 'Portugal', sort: 'guests' };
 
@@ -311,7 +311,7 @@ function listenToChart(name) {
         if (value && value.month_key && value.month_key.length) { setLinkedMonth(value.month_key[0]); }
       });
     } catch (error) { /* the heatmap has no pointer selection: its cells are large enough */ }
-    // Right on a point or a heatmap cell (or the number written in it)
+    // Right on a point or a heatmap cell
     view.addEventListener('pointerover', function (event, item) {
       if (item && item.mark && ['symbol', 'rect', 'text'].indexOf(item.mark.marktype) >= 0 && item.datum && item.datum.month_key) {
         setLinkedMonth(item.datum.month_key);
@@ -321,7 +321,7 @@ function listenToChart(name) {
   // A click on a country selects it; a second click on the selected country clears the selection. Besides the
   // marks, the whole row of a country is clickable: its name on the left, the line of the dumbbell, the ridge
   // and the empty space of the row (students' request, 1 December)
-  if (['c4', 'c7', 'c8', 'c9'].indexOf(name) >= 0) {
+  if (['c4', 'c6', 'c7', 'c8'].indexOf(name) >= 0) {
     view.addEventListener('click', function (event, item) {
       if (item && item.datum && item.datum.country_group) { toggleCountry(item.datum.country_group); return; }
       const country = rowCountryAt(name, event.clientX, event.clientY);
@@ -341,23 +341,23 @@ function listenToChart(name) {
   }
 }
 
-// ── I7, I9: selected country and sort order on the detail screen ────────────
+// ── I7, I8: selected country and sort order on the detail screen ────────────
 
 // The country of the row under the pointer, read from the country names the chart draws: the y axis labels of
-// C4, C7 and C8 (a row is centred on its label) or the names of the ridgeline C9 (a ridge rises above the line
+// C4, C6 and C7 (a row is centred on its label) or the names of the ridgeline C8 (a ridge rises above the line
 // its name sits on). null outside the rows, for example on the title or the x axis.
 function rowCountryAt(name, x, y) {
   const container = document.getElementById(name);
   const box = container.getBoundingClientRect();
   if (x < box.left || x > box.right) { return null; }
-  const selector = name === 'c9' ? '#c9 .mark-text.role-mark text' : '#' + name + ' .role-axis-label text';
+  const selector = name === 'c8' ? '#c8 .mark-text.role-mark text' : '#' + name + ' .role-axis-label text';
   const known = new Set(DASHBOARD_DATA.country_medians.map(function (row) { return row.country_group; }));
   const labels = Array.from(document.querySelectorAll(selector)).filter(function (t) { return known.has(t.textContent); })
     .map(function (t) { const r = t.getBoundingClientRect(); return { country: t.textContent, top: r.top, bottom: r.bottom, middle: (r.top + r.bottom) / 2 }; })
     .sort(function (a, b) { return a.middle - b.middle; });
   if (!labels.length) { return null; }
   const step = labels.length > 1 ? (labels[labels.length - 1].middle - labels[0].middle) / (labels.length - 1) : 20;
-  if (name === 'c9') {
+  if (name === 'c8') {
     // Each row goes from the line of the name above it down to its own line (a little below the name)
     const lines = labels.map(function (l) { return l.bottom + 4; });
     for (let i = 0; i < labels.length; i++) {
@@ -420,7 +420,7 @@ function updateCountryDetails() {
   next.setAttribute('aria-label', position < order.length - 1 ? 'Next country: ' + order[position + 1] : 'Next country (none)');
 }
 
-// Select a country (or none, with null). A country of the list adds a row to C4, C7 and C8, so those charts are
+// Select a country (or none, with null). A country of the list adds a row to C4, C6 and C7, so those charts are
 // drawn again when it comes or goes; the other changes only set the chart parameter.
 function selectCountry(name) {
   name = name || null;
@@ -432,7 +432,7 @@ function selectCountry(name) {
   updateTextAlternatives();
   announce(name ? 'Selected country: ' + name + '.' : 'No country selected.');
   const done = setParameter('selected_country', name || '');
-  return rowsChange ? done.then(function () { return redrawCharts(['c4', 'c7', 'c8']); }) : done;
+  return rowsChange ? done.then(function () { return redrawCharts(['c4', 'c6', 'c7']); }) : done;
 }
 
 // A second click (or Enter) on the selected country clears the selection
@@ -610,12 +610,12 @@ function connectCountrySelection() {
   });
   connectCountryCombo();
   // Found in the browser: changing sort_order in a drawn chart does not reorder its rows (Vega does not
-  // recompute the sorted axis when only the sort key changes), so the four country charts are drawn again
+  // recompute the sorted axis when only the sort key changes), so the three sorted country charts are drawn again
   document.querySelectorAll('input[name="sort"]').forEach(function (radio) {
     radio.addEventListener('change', function () {
       STATE.sort = radio.value;
       updateCountryDetails();
-      redrawCharts(['c4', 'c9', 'c7', 'c8']);
+      redrawCharts(['c4', 'c6', 'c7']);
       updateTextAlternatives();
       announce(STATE.sort === 'guests' ? 'Countries sorted by number of guests, Other last.'
         : 'Countries sorted alphabetically, Other last.');
@@ -705,10 +705,10 @@ const KEYBOARD_CONFIG = {
   // Detail screen: moving the focus only shows the value; Enter or Space selects the country (again: clears it)
   c4: { pattern: / % of the guests of the hotel /, series: function (l) { return l.split(': ')[0].split(', ')[1]; },
         seriesWord: 'Hotel', order: 'y', unit: 'Country', onSelect: function (l) { toggleCountry(l.split(', ')[0]); } },
-  // C9 (ridgeline): one series per market (Alt + up/down changes market, same month), its months from left to right
-  c9: { pattern: / % of its guests arrive this month/, series: function (l) { return l.split(', ')[0]; }, seriesWord: 'Country',
+  // C8 (ridgeline): one series per market (Alt + up/down changes market, same month), its months from left to right
+  c8: { pattern: / % of its guests arrive this month/, series: function (l) { return l.split(', ')[0]; }, seriesWord: 'Country',
         order: 'x', unit: 'Month', onSelect: function (l) { toggleCountry(l.split(', ')[0]); } },
-  c7: { pattern: /: nights per stay, median /, series: function () { return ''; }, order: 'y', unit: 'Country',
+  c6: { pattern: /: nights per stay, median /, series: function () { return ''; }, order: 'y', unit: 'Country',
         onSelect: function (l) { toggleCountry(l.split(': ')[0]); } },
   c5: { pattern: /^[^,;]*: [\d,]+ guests$/, series: function () { return ''; }, order: 'value', unit: 'Country',
         onSelect: function (l) { toggleCountry(l.split(': ')[0]); } }
@@ -716,7 +716,7 @@ const KEYBOARD_CONFIG = {
 // C2 (heatmap): one series per hotel, its cells in reading order (row by row: month after month)
 KEYBOARD_CONFIG.c2 = Object.assign({}, KEYBOARD_CONFIG.c1, { order: 'reading', unit: 'Month' });
 KEYBOARD_CONFIG.c3 = KEYBOARD_CONFIG.c1;
-KEYBOARD_CONFIG.c8 = Object.assign({}, KEYBOARD_CONFIG.c7, { pattern: /: days booked in advance, median / });
+KEYBOARD_CONFIG.c7 = Object.assign({}, KEYBOARD_CONFIG.c6, { pattern: /: days booked in advance, median / });
 
 const KEYBOARD = {};       // per chart: series names, marks per series, position, overlay, live region
 
@@ -988,7 +988,7 @@ function countryShares() {
   return { sums: sums, totals: totals };
 }
 
-// C7, C8: precomputed box numbers for the filters, in the order of the rows
+// C6, C7: precomputed box numbers for the filters, in the order of the rows
 function boxRows() {
   const order = countryOrder();
   return DASHBOARD_DATA.country_medians.filter(function (row) {
@@ -996,7 +996,7 @@ function boxRows() {
   }).sort(function (a, b) { return order.indexOf(a.country_group) - order.indexOf(b.country_group); });
 }
 
-// C9: the markets drawn (the selected country, the top 10 and Other at the bottom), each with its months
+// C8: the markets drawn (the selected country, the top 10 and Other at the bottom), each with its months
 function ridgeMarkets() {
   const order = countryOrder();
   return order.map(function (country) {
@@ -1033,7 +1033,7 @@ function longText(name) {
     const field = { c1: 'guests', c2: 'cancel_rate', c3: 'median_price' }[name];
     const show = { c1: function (v) { return formatCount(v) + ' guests'; }, c2: formatPercent, c3: formatEuros }[name];
     // C2 is a heatmap: a reader also needs to know how its colour classes work
-    const intro = name === 'c2' ? 'Five colour classes of one hue, from below 20 % (lightest) to 50 % or more (darkest); each cell is labelled with its class: <20, ∼25, ∼35, ∼45 or ≥50. ' : '';
+    const intro = name === 'c2' ? 'Five colour classes of one hue, from below 20 % (lightest) to 50 % or more (darkest). ' : '';
     return showing + intro + hotelsShown().map(function (hotel) {
       const rows = monthTableRows().filter(function (row) { return row.hotel === hotel; });
       const e = extremes(rows, function (row) { return row[field]; });
@@ -1052,7 +1052,7 @@ function longText(name) {
         ' are the largest; Other ' + formatPercent(other) + '.';
     }).join(' ') + (STATE.country ? ' Selected: ' + STATE.country + '.' : ' No country selected.');
   }
-  if (name === 'c9') {
+  if (name === 'c8') {
     const markets = ridgeMarkets();
     if (!markets.length) { return showing + 'No market has guests with these filters.'; }
     const peaks = markets.map(function (m) { return { country: m.country, peak: peakMonth(m.months) }; });
@@ -1066,9 +1066,9 @@ function longText(name) {
       (!STATE.country ? '' : selected ? ' Selected: ' + STATE.country + '.' : '') +
       ' Every month is in the data table.';
   }
-  if (name === 'c7' || name === 'c8') {
-    const prefix = name === 'c7' ? 'nights' : 'lead';
-    const unit = name === 'c7' ? ' nights' : ' days';
+  if (name === 'c6' || name === 'c7') {
+    const prefix = name === 'c6' ? 'nights' : 'lead';
+    const unit = name === 'c6' ? ' nights' : ' days';
     const rows = boxRows();
     const e = extremes(rows, function (r) { return r[prefix + '_median']; });
     const selected = rows.find(function (r) { return r.country_group === STATE.country; });
@@ -1124,7 +1124,7 @@ function tableFor(name) {
         }));
       }));
   }
-  if (name === 'c9') {
+  if (name === 'c8') {
     return tableHtml(caption + " (% of each market's guests of the year arriving in each month)",
       ['Country'].concat(MONTH_NAMES.map(function (m) { return m.slice(0, 3); })),
       ridgeMarkets().map(function (m) {
@@ -1134,8 +1134,8 @@ function tableFor(name) {
         }));
       }));
   }
-  if (name === 'c7' || name === 'c8') {
-    const prefix = name === 'c7' ? 'nights' : 'lead';
+  if (name === 'c6' || name === 'c7') {
+    const prefix = name === 'c6' ? 'nights' : 'lead';
     return tableHtml(caption, ['Country', 'Median', 'Box (middle half)', 'Line (most stays)', 'Guests'],
       boxRows().map(function (r) {
         return [r.country_group, formatShort(r[prefix + '_median']), formatShort(r[prefix + '_q1']) + ' to ' + formatShort(r[prefix + '_q3']),
