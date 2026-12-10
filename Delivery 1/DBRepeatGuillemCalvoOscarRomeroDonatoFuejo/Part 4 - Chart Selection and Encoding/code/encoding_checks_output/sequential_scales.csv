@@ -1,0 +1,5 @@
+scale,theme,classes,lightness L* (normal),order kept with deuteranopia,smallest step in L* (deuteranopia),classes under 3:1 on the box
+C2 Purples,light,5,77 / 65 / 55 / 41 / 23,True,10.7,2
+C2 Purples,night,5,77 / 65 / 55 / 41 / 23,True,10.7,2
+C5 blues,light,5,89 / 80 / 58 / 35 / 25,True,9.9,2
+C5 blues,night,5,89 / 80 / 58 / 35 / 25,True,9.9,2

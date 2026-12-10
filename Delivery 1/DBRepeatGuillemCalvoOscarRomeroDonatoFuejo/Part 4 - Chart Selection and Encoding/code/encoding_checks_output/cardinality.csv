@@ -1,0 +1,11 @@
+,distinct values
+hotel (colour + line style + point shape),2
+"arrival month, timeline (x axis of C1 and C3)",26
+calendar month (columns of C2),12
+hotel and year (rows of C2),6
+classes of % cancelled (colour of C2),5
+"countries on the axis: top 10 + Other (C4, C6, C7)",11
+countries on the axis with one chosen from the list,12
+other countries in the list (at least 20 stays),53
+classes of guests (colour of the C5 map),5
+all countries with a name (map),178

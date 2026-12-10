@@ -1,0 +1,15 @@
+use,theme,hex,chart box,contrast,needed,pass
+City Hotel,light,#0072B2,#FFFFFF,5.19,3:1,True
+City Hotel,night,#56B4E9,#1E1E1E,7.22,3:1,True
+Resort Hotel,light,#D55E00,#FFFFFF,3.87,3:1,True
+Resort Hotel,night,#E69F00,#1E1E1E,7.4,3:1,True
+Selected country,light,#009E73,#FFFFFF,3.42,3:1,True
+Selected country,night,#009E73,#1E1E1E,4.87,3:1,True
+Outline of the other countries,light,#444444,#FFFFFF,9.74,3:1,True
+Outline of the other countries,night,#B3B3B3,#1E1E1E,7.95,3:1,True
+Focus ring,light,#0066CC,#FFFFFF,5.57,3:1,True
+Focus ring,night,#56B4E9,#1E1E1E,7.22,3:1,True
+Secondary text,light,#444444,#FFFFFF,9.74,4.5:1,True
+Secondary text,night,#B3B3B3,#1E1E1E,7.95,4.5:1,True
+Main text,light,#1A1A1A,#FFFFFF,17.4,4.5:1,True
+Main text,night,#F2F2F2,#1E1E1E,14.89,4.5:1,True

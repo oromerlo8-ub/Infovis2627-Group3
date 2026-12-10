@@ -1,0 +1,19 @@
+item,result,evidence
+Bars and areas include zero,met,The box plots C6 and C7 (bars from Q1 to Q3) are on scales from zero; the dumbbell starts at zero
+No log scale with values of 0 or less,met,No log scale in any chart
+Discrete colour with 20 categories or fewer,met,Hotels: 2; selected country / others: 2; heatmap: 5 classes; map: 5 classes
+Shape with 8 categories or fewer,met,"2 shapes (circle, square) for the hotels"
+No size on nominal fields,met,No chart uses size
+"Lines and areas have x and y, at least one continuous",met,"C1 and C3: temporal x, quantitative y"
+Bar and tick not continuous on both x and y,met,Boxes and median ticks have a nominal y (country)
+Rect (heatmap) with discrete x and y,met,C2: month (ordinal) by hotel and year (nominal); checked by code (rect_without_d_d)
+Same field not on x and y,met,Checked by code
+No stacking of means or medians,met,No stacking
+Soft: the main quantitative field is on position,adapted,"C2 shows the % cancelled by five classes of one hue (darker = more) with no text in the cells (a calendar heatmap, students' choice; colour revised after the teacher's feedback, labels removed on 7 December); all other measures are on position"
+Soft: at most 12 bins,met,Heatmap: 5 classes (below 20 % to 50 % or more); map: 5 classes
+Soft: numeric fields are not nominal,met,Month numbers are ordinal (heatmap columns) or a time unit; years are rows or filters
+Soft: ordinal fields with more than 30 values treated as quantitative,met,No such field
+Soft: a count or measure when all fields are discrete,met,The heatmap (all positions discrete) has the % cancelled on colour
+Soft: temporal data on the x axis,met,"C1, C3 and the months of C2"
+Soft: no text channel for quantitative fields,met,"Text marks carry hotel, country and month names"
+Maps,outside DRACO,"C5 judged with the GeoHandout: TopoJSON, Equal Earth projection, map of the data period, classes named in the legend"

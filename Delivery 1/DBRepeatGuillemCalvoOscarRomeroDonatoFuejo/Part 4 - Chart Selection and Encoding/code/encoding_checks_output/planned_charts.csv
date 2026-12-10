@@ -1,0 +1,8 @@
+chart,question,screen,mark,x,y,color,other
+C1 Guests per month,Q1,Main,line,arrival month (temporal),"guests of stays (quantitative, sum)","hotel (nominal, 2)",strokeDash = hotel; separate point layer with shape = hotel; direct labels
+C2 Bookings cancelled per month,Q4,Main,rect,"calendar month (ordinal, 12)","hotel and year (nominal, 6)","% cancelled in 5 classes of one hue (ordinal, sequential; darker = more)","calendar heatmap; no text in the cells (lightness only, students' decision of 7 December); outline on the linked month"
+C3 Median price per month,Q6,Main,line,arrival month (temporal),median price per night (quantitative),"hotel (nominal, 2)",strokeDash = hotel; separate point layer with shape = hotel; direct labels
+C4 Guests by country and hotel,Q2,Detail,point + rule,% of the hotel's guests (quantitative),"country, top 10 + Other (nominal, 11 or 12)","hotel (nominal, 2)",dumbbell: shape = hotel; a grey rule joins the two dots of a country
+C5 Map of guests,Q2,"Detail (own card, next to C4)",geoshape,-,-,"guests in 5 classes (ordinal, sequential)",country shape; outline on the selected country
+C6 Nights per country,Q3,Detail,boxplot,"nights (quantitative, quartiles)","country, top 10 + Other (nominal, 11 or 12)","selected country / others (nominal, 2)",stripes on the selected box
+C7 Booking advance per country,Q5,Detail,boxplot,"days booked ahead (quantitative, quartiles)","country, top 10 + Other (nominal, 11 or 12)","selected country / others (nominal, 2)",stripes on the selected box

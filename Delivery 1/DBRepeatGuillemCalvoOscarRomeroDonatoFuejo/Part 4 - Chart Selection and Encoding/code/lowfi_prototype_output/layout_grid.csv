@@ -1,0 +1,11 @@
+screen,part,x_px,y_px,width_px,height_px
+frame,header,0,0,1536,64
+frame,kpis,16,76,1216,90
+frame,filters,1248,76,272,738
+frame,footer,16,826,1504,38
+main,chart_main,16,178,1216,338
+main,chart_left,16,533,600,282
+main,chart_right,632,533,600,282
+detail,chart_left,16,178,600,332
+detail,chart_right,632,178,600,332
+detail,chart_wide,16,526,1216,288
