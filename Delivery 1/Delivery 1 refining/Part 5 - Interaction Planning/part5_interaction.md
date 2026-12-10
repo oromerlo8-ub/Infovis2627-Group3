@@ -8,16 +8,16 @@ Interaction lets Natalia choose what to see, but every action has a cognitive co
 
 | # | Interaction | Course type | Mantra step |
 |---|---|---|---|
-| I1 | Hotel filter | Manipulation: filter | Zoom and filter |
-| I2 | Year filter | Manipulation: filter | Zoom and filter |
-| I3 | Filters kept between screens | Exploration: navigation | Overview first |
-| I4 | Reset filters | Manipulation: filter | Zoom and filter |
+| I1 | Hotel filter | Manipulation: what to show (filter) | Zoom and filter |
+| I2 | Year filter | Manipulation: what to show (filter) | Zoom and filter |
+| I3 | Filters kept between screens | Problem solving: linked views | Zoom and filter |
+| I4 | Reset filters | Manipulation: what to show (filter) | Overview first |
 | I5 | Linked month highlight | Problem solving: linked views | Details on demand |
 | I6 | Tooltips | Problem solving: details on demand | Details on demand |
 | I7 | Select a country | Problem solving: linked views | Details on demand |
-| I8 | Sort toggle | Manipulation: order | Zoom and filter |
-| I9 | Table view | Problem solving: details on demand | Details on demand |
-| I10 | Night mode | Manipulation: change style | Customisation |
+| I8 | Sort toggle | Manipulation: how to show (order) | Outside the mantra |
+| I9 | Table view | Manipulation: how to show (change style) | Details on demand |
+| I10 | Night mode | Manipulation: how to show (change style) | Outside the mantra |
 
 ## Interactions between charts
 
@@ -35,16 +35,16 @@ There is no animation: comparing frames of an animated chart relies on memory an
 
 ## Feasibility
 
-Every chart feature was built in a small Vega-Altair test and compiled to SVG; the tables, reset and links need only HTML. Because each chart is embedded separately, with its own alternative text, selections are passed between charts with a few lines of JavaScript, built and tested in Part 6. Figures 1 and 2 show where each interaction appears.
+Every chart feature was built in a small Vega-Altair test and compiled to SVG; the tables, reset and links need only HTML. Because each chart is embedded separately, with its own alternative text, selections are passed between charts with a few lines of JavaScript, built and tested in Part 6. Figures 5.1 and 5.2 show where each interaction appears.
 
 ## Figures
 
 ![Main screen wireframe with numbered marks: filters, reset, link, night mode, a dashed rule at the same month in both line charts and an outlined column in the heatmap, a tooltip and the Table buttons.](images/prototype_main_interactions.png)
 
-*Figure 1. Main screen with interactions I1 to I6, I9 and I10. Source: our design; code: prototype_interactions.ipynb.*
+*Figure 5.1. Main screen with interactions I1 to I6, I9 and I10. Source: our design; code: prototype_interactions.ipynb.*
 
 ![Detail screen wireframe with numbered marks: filters, reset, link, night mode, the selected country outlined in the dumbbell, the map and the box plots, a tooltip on the map, the sort toggle and the selected-country panel.](images/prototype_detail_interactions.png)
 
-*Figure 2. Detail screen with interactions I1 to I4, I6, I7 and I8 to I10. Source: our design; code: prototype_interactions.ipynb.*
+*Figure 5.2. Detail screen with interactions I1 to I4, I6, I7 and I8 to I10. Source: our design; code: prototype_interactions.ipynb.*
 
-*Use of AI in this part: Claude (Anthropic) proposed interaction options and wrote the feasibility tests and the annotated wireframes; we chose the interactions and removed the animation after the teacher's feedback, and reviewed and edited the text.*
+*Use of AI in this part: Claude proposed interaction options and wrote the feasibility tests and the annotated wireframes; we decided the interactions and made further polishing on the dashboard content.*

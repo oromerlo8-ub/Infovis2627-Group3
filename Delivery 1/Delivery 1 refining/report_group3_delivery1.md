@@ -37,11 +37,11 @@
 
 ## Dataset scope and coverage
 
-We compared 119,390 bookings at a Lisbon city hotel and an Algarve resort to see how demand changed through the year. Arrivals ran from July 2015 to August 2017, making 2016 the only complete year. We therefore compared the hotels month by month, since annual totals would give 2016 an advantage simply because it covers more months. We grouped the 32 fields (15 categorical and 17 numerical) by what they tell us about the guests, their stay and the booking itself (Figures 1–4).
+We compared 119,390 bookings at a Lisbon city hotel and an Algarve resort to see how demand changed through the year. Arrivals ran from July 2015 to August 2017, making 2016 the only complete year. We therefore compared the hotels month by month, since annual totals would give 2016 an advantage simply because it covers more months. We grouped the 32 fields (15 categorical and 17 numerical) by what they tell us about the guests, their stay and the booking itself (Figures 1.1–1.4).
 
 ## Data cleaning criteria
 
-When we added up the adults, children and babies on each booking, we found 180 with nobody listed, so we excluded them. We also removed a negative nightly rate (−6.38), a rate of 5,400 above our 5,000 cutoff, and two bookings listing nine or more babies, which we judged to be recording errors. Five more had a missing child count or an undefined market segment or booking channel. Removing these 189 rows left 119,201 bookings (Figure 5).
+When we added up the adults, children and babies on each booking, we found 180 with nobody listed, so we excluded them. We also removed a negative nightly rate (−6.38), a rate of 5,400 above our 5,000 cutoff, and two bookings listing nine or more babies, which we judged to be recording errors. Five more had a missing child count or an undefined market segment or booking channel. Removing these 189 rows left 119,201 bookings (Figure 1.5).
 
 A missing entry meant different things depending on the field. We recorded “No agent” or “No company” when no intermediary was listed and treated 1,169 undefined meal entries as “No meal package”. For 478 bookings we had no way to establish the guest’s country, so we used “Unknown”. We interpreted CN as Canada in 1,279 bookings because China already appeared as CHN and Canada was otherwise absent, although the records cannot confirm that assumption.
 
@@ -49,61 +49,61 @@ We kept unusual entries that could represent real bookings, including zero price
 
 ## Booking patterns and analytical decisions
 
-Looking at how far ahead people booked, we saw that a few very early reservations pulled the mean up to 104 days. We chose the median of 69 days because it better describes a typical booking (Figure 6). Most stays lasted one to four nights, with peaks at one and two weeks, and Portugal accounted for 40.7% of bookings (Figures 7–8). Prices varied most at the resort, where the median nightly rate rose from 46.8 in November to 180.4 in August (Figures 9–10).
+Looking at how far ahead people booked, we saw that a few very early reservations pulled the mean up to 104 days. We chose the median of 69 days because it better describes a typical booking (Figure 1.6). Most stays lasted one to four nights, with peaks at one and two weeks, and Portugal accounted for 40.7% of bookings (Figures 1.7–1.8). Prices varied most at the resort, where the median nightly rate rose from 46.8 in November to 180.4 in August (Figures 1.9–1.10).
 
-In the raw data, 37.0% of bookings were cancelled, but the rate ranged from 9.6% for bookings made within a week of arrival to 67.7% for those made more than a year ahead. For non-refundable bookings it reached 99.4%, a figure repeated entries may have inflated (Figure 11). We therefore kept booking lead time alongside cancellations, and calculated the arrival date, total guests and total nights for each booking so we could compare demand by hotel, country and price. We left final reservation status out of any prediction because it already tells us whether the booking was cancelled. These findings describe a historical period. For current planning, we would need fresh bookings daily or monthly, depending on the decision.
+In the raw data, 37.0% of bookings were cancelled, but the rate ranged from 9.6% for bookings made within a week of arrival to 67.7% for those made more than a year ahead. For non-refundable bookings it reached 99.4%, a figure repeated entries may have inflated (Figure 1.11). We therefore kept booking lead time alongside cancellations, and calculated the arrival date, total guests and total nights for each booking so we could compare demand by hotel, country and price. We left final reservation status out of any prediction because it already tells us whether the booking was cancelled. These findings describe a historical period. For current planning, we would need fresh bookings daily or monthly, depending on the decision.
 
 ## Figures
 
 ![Table listing, for fields 1 to 16, their meaning, data type, order and whether they are temporal or geographic.](<Part 1 - Exploratory Data Analysis/images/dictionary_A1_meaning_type.png>)
 
-*Figure 1. What fields 1–16 measure and how we classified them.*
+*Figure 1.1. What fields 1–16 measure and how we classified them.*
 
 ![Second part of the meaning and data type table, fields 17 to 32.](<Part 1 - Exploratory Data Analysis/images/dictionary_A2_meaning_type.png>)
 
-*Figure 2. What fields 17–32 measure and how we classified them.*
+*Figure 1.2. What fields 17–32 measure and how we classified them.*
 
 ![Table of range or domain, units, precision needed and missing placeholders for fields 1 to 16.](<Part 1 - Exploratory Data Analysis/images/dictionary_B1_values.png>)
 
-*Figure 3. Values, units, precision and missing entries for fields 1–16.*
+*Figure 1.3. Values, units, precision and missing entries for fields 1–16.*
 
 ![Table of range or domain, units, precision needed and missing placeholders for fields 17 to 32.](<Part 1 - Exploratory Data Analysis/images/dictionary_B2_values.png>)
 
-*Figure 4. Values, units, precision and missing entries for fields 17–32.*
+*Figure 1.4. Values, units, precision and missing entries for fields 17–32.*
 
 ![Bar chart of bookings affected by each quality issue; company NULL affects 94.3 percent and duplicates 26.8 percent.](<Part 1 - Exploratory Data Analysis/images/quality_issues.png>)
 
-*Figure 5. Bookings affected by each data quality issue.*
+*Figure 1.5. Bookings affected by each data quality issue.*
 
-![Histogram of lead time: most bookings are made within 30 days, with a long tail to 737 days.](<Part 1 - Exploratory Data Analysis/images/eda_lead_time.png>)
+![Histogram of lead time: bookings spread from the same day to about a year ahead, with a median of 69 days and a long tail to 737 days.](<Part 1 - Exploratory Data Analysis/images/eda_lead_time.png>)
 
-*Figure 6. Days between booking and arrival. Early bookings pull the mean above the median.*
+*Figure 1.6. Days between booking and arrival. Early bookings pull the mean above the median.*
 
 ![Bar chart of nights per booking: most stays last 1 to 4 nights, with peaks at 7 and 14.](<Part 1 - Exploratory Data Analysis/images/eda_total_nights.png>)
 
-*Figure 7. Nights per booking. Stays cluster at seven and fourteen nights.*
+*Figure 1.7. Nights per booking. Most stays last one to four nights, with smaller peaks at seven and fourteen.*
 
 ![Bar chart of the ten main countries: Portugal 40.7 percent, then United Kingdom, France and Spain.](<Part 1 - Exploratory Data Analysis/images/eda_countries.png>)
 
-*Figure 8. The ten most frequent countries of origin in the booking records.*
+*Figure 1.8. The ten most frequent countries of origin in the booking records.*
 
 ![Line chart of monthly bookings by hotel: the city hotel is always higher, both follow a yearly cycle.](<Part 1 - Exploratory Data Analysis/images/eda_bookings_over_time.png>)
 
-*Figure 9. Monthly bookings at the city hotel and the resort.*
+*Figure 1.9. Monthly bookings at the city hotel and the resort.*
 
 ![Line chart of median price by month: the resort peaks in August at 180.4, the city hotel stays between 79 and 119.](<Part 1 - Exploratory Data Analysis/images/eda_price_by_month.png>)
 
-*Figure 10. Median nightly rate by month at each hotel.*
+*Figure 1.10. Median nightly rate by month at each hotel.*
 
 ![Four bar charts of cancellation rates by lead time, deposit type, market segment and country.](<Part 1 - Exploratory Data Analysis/images/eda_cancellation_rates.png>)
 
-*Figure 11. Cancellation rates by booking lead time, deposit, market segment and country.*
+*Figure 1.11. Cancellation rates by booking lead time, deposit, market segment and country.*
 
 ## Data source
 
 Antonio, N., de Almeida, A. and Nunes, L. (2019). Hotel booking demand datasets. *Data in Brief*, 22, 41–49. https://doi.org/10.1016/j.dib.2018.11.126
 
-*Use of AI in this part: Claude analyzed the data, wrote the code of the exploration notebooks and of the cleaning script and drafted a first text considering the cleaning decisions and a selection of simple graphs that could be used; We chose the cleaning rules, checked the figures against the notebook outputs, rewrote and completed the text.*
+*Use of AI in this part: Claude analysed the data, wrote the code of the exploration notebooks and of the cleaning script and drafted a first text considering the cleaning decisions and a selection of simple graphs that could be used; we chose the cleaning rules, checked the figures against the notebook outputs, rewrote and completed the text.*
 
 ```{=latex}
 \newpage
@@ -115,11 +115,11 @@ Antonio, N., de Almeida, A. and Nunes, L. (2019). Hotel booking demand datasets.
 
 ## Target audience and reporting context
 
-We designed the dashboard for the analysts of a regional tourism observatory, a team of about four people who prepare a monthly report on Lisbon and the Algarve for the regional tourism board, their internal customer. They are used to all kinds of visualizations, especially to complex graphs showing multidimensional data and many casuistry. They will use it on an office desktop computer with a 16:9 screen, the only platform we design for, once a month when they write the report and occasionally when the board asks for a campaign. The data has no personal information, only aggregated bookings, so it can be shared inside the observatory without restrictions. Our bookings come from one city hotel in Lisbon and one resort in the Algarve: this gives the analysts two destinations to compare, but they would need records from more hotels before drawing conclusions about either region.
+We designed the dashboard for the analysts of a regional tourism observatory, a team of about four people who prepare a monthly report on Lisbon and the Algarve for the regional tourism board, their internal customer. They read charts of different complexities every week, from simple line and bar charts to graphs that combine several variables. They will use it on an office desktop computer with a 16:9 screen, the only platform we design for, once a month when they write the report and occasionally when the board asks for a campaign. The data has no personal information, only aggregated bookings, so it can be shared inside the observatory without restrictions. Our bookings come from one city hotel in Lisbon and one resort in the Algarve: this gives the analysts two destinations to compare, but they would need records from more hotels before drawing conclusions about either region.
 
 ## Persona and scenario
 
-Natalia (Figure 1) is a tourism analyst who advises the board on when and where to promote Lisbon and the Algarve. Her goal is to decide which markets the next campaign should reach and when it should start. What keeps her up at night is presenting a recommendation that turns out to be wrong because a partial year or a cancelled booking distorted a figure.
+Natalia (Figure 2.1) is a tourism analyst who advises the board on when and where to promote Lisbon and the Algarve. Her goal is to decide which markets the next campaign should reach and when it should start. What keeps her up at night is presenting a recommendation that turns out to be wrong because a partial year or a cancelled booking distorted a figure.
 
 Scenario: in the first days of each month, Natalia sits at her desk to prepare the report. She opens the dashboard, reads the four key figures and follows the two hotels through the seasons to see where their busiest months coincide and where they differ. Because she has deuteranopia, the labels and different line styles help her keep track of each hotel. She then opens the detail screen to see which markets fill each hotel, how long they stay and how early they book. The scenario ends when she has written whom the next campaign should reach and when it should begin.
 
@@ -127,12 +127,12 @@ Scenario: in the first days of each month, Natalia sits at her desk to prepare t
 |---|---|
 | Characteristics | Degree in economics; ten years at the observatory; methodical; deuteranopia (red-green colour vision deficiency) |
 | Context | Monthly report for the tourism board; works alone at her desk and presents the conclusions to her team |
-| Technology | Desktop computer with a 24-inch 16:9 screen and a mouse; uses spreadsheets and reads standard charts every week |
+| Technology | Desktop computer with a 24-inch 16:9 screen and a mouse; uses spreadsheets and reads charts of different complexities every week |
 | Goals | Know when each destination is busiest, which markets fill it and how far ahead they book |
 | Desires | One screen per topic, exact values when she needs them, the same filters on both screens |
 | Pains | Country codes she has to translate, partial years mixed with complete ones, red-green colour codes, charts without units |
 
-*Figure 1. Persona card of Natalia, following the course's persona technique (characteristics, technology, goals, desires and pains).*
+*Figure 2.1. Persona card of Natalia, following the course's persona technique (characteristics, technology, goals, desires and pains).*
 
 ## Analytical questions by dashboard screen
 
@@ -212,23 +212,23 @@ The map uses the Equal Earth projection, which keeps country areas true. Guest n
 
 ## Prototype and how it answers the questions
 
-Both screens share one frame (Figures 1 and 2): title, four key figures, a filter panel and a footer with the source. On the main screen Natalia reads Q1 in the large line chart and relates it to Q4 and Q6 in the two charts below, which share its months. On the detail screen the dumbbell ranks the markets and the map next to it shows where they are (Q2), and the box plots answer Q3 and Q5. No screen shows more than three charts, following the cognitive accessibility limits. We checked both themes with simulated deuteranopia (Figure 3): the hotel and selection colours reach 3:1 against their background, and all charts pass the DRACO design checks that apply to them.
+Both screens share one frame (Figures 4.1 and 4.2): title, four key figures, a filter panel and a footer with the source. On the main screen Natalia reads Q1 in the large line chart and relates it to Q4 and Q6 in the two charts below, which share its months. On the detail screen the dumbbell ranks the markets and the map next to it shows where they are (Q2), and the box plots answer Q3 and Q5. The main screen shows three charts; the detail screen shows four in three cards, as the two box plots share one card and one country axis, so each screen has at most three boxes to scan. We checked both themes with simulated deuteranopia (Figure 4.3): the hotel and selection colours reach 3:1 against their background, and all charts pass the DRACO design checks that apply to them.
 
 ## Figures
 
 ![Wireframe of the main screen: header, four KPI boxes, a large line chart, a calendar heatmap in five grey classes and a smaller line chart, and a filter panel on the right.](<Part 4 - Chart Selection and Encoding/images/lowfi_main_screen.png>)
 
-*Figure 1. Our main screen layout at 1536 × 864 pixels.*
+*Figure 4.1. Our main screen layout at 1536 × 864 pixels.*
 
 ![Wireframe of the detail screen: header, four KPI boxes, a dumbbell chart, a world map in grey classes, two box plots side by side, and a filter panel with the selected country.](<Part 4 - Chart Selection and Encoding/images/lowfi_detail_screen.png>)
 
-*Figure 2. Our layout for exploring guest origins and comparing markets.*
+*Figure 4.2. Our layout for exploring guest origins and comparing markets.*
 
 ![Colour swatches of the dashboard with contrast ratios, in the light and night themes, with normal vision and with simulated deuteranopia, and the five heatmap classes.](<Part 4 - Chart Selection and Encoding/images/palette_check.png>)
 
-*Figure 3. Hotel colours and heatmap classes in light and night mode, including simulated deuteranopia.*
+*Figure 4.3. Hotel colours and heatmap classes in light and night mode, including simulated deuteranopia.*
 
-*Use of AI in this part: Claude wrote the code of the encoding checks and the wireframes as well as writing the description of the dashboard prototype; We chose the charts, the colours and the layout, and reviewed and edited the text.*
+*Use of AI in this part: Claude wrote the code of the encoding checks and the wireframes as well as writing the description of the dashboard prototype; we chose the charts, the colours and the layout, and reviewed and edited the text.*
 
 ```{=latex}
 \newpage
@@ -244,16 +244,16 @@ Interaction lets Natalia choose what to see, but every action has a cognitive co
 
 | # | Interaction | Course type | Mantra step |
 |---|---|---|---|
-| I1 | Hotel filter | Manipulation: filter | Zoom and filter |
-| I2 | Year filter | Manipulation: filter | Zoom and filter |
-| I3 | Filters kept between screens | Exploration: navigation | Overview first |
-| I4 | Reset filters | Manipulation: filter | Zoom and filter |
+| I1 | Hotel filter | Manipulation: what to show (filter) | Zoom and filter |
+| I2 | Year filter | Manipulation: what to show (filter) | Zoom and filter |
+| I3 | Filters kept between screens | Problem solving: linked views | Zoom and filter |
+| I4 | Reset filters | Manipulation: what to show (filter) | Overview first |
 | I5 | Linked month highlight | Problem solving: linked views | Details on demand |
 | I6 | Tooltips | Problem solving: details on demand | Details on demand |
 | I7 | Select a country | Problem solving: linked views | Details on demand |
-| I8 | Sort toggle | Manipulation: order | Zoom and filter |
-| I9 | Table view | Problem solving: details on demand | Details on demand |
-| I10 | Night mode | Manipulation: change style | Customisation |
+| I8 | Sort toggle | Manipulation: how to show (order) | Outside the mantra |
+| I9 | Table view | Manipulation: how to show (change style) | Details on demand |
+| I10 | Night mode | Manipulation: how to show (change style) | Outside the mantra |
 
 ## Interactions between charts
 
@@ -271,19 +271,19 @@ There is no animation: comparing frames of an animated chart relies on memory an
 
 ## Feasibility
 
-Every chart feature was built in a small Vega-Altair test and compiled to SVG; the tables, reset and links need only HTML. Because each chart is embedded separately, with its own alternative text, selections are passed between charts with a few lines of JavaScript, built and tested in Part 6. Figures 1 and 2 show where each interaction appears.
+Every chart feature was built in a small Vega-Altair test and compiled to SVG; the tables, reset and links need only HTML. Because each chart is embedded separately, with its own alternative text, selections are passed between charts with a few lines of JavaScript, built and tested in Part 6. Figures 5.1 and 5.2 show where each interaction appears.
 
 ## Figures
 
 ![Main screen wireframe with numbered marks: filters, reset, link, night mode, a dashed rule at the same month in both line charts and an outlined column in the heatmap, a tooltip and the Table buttons.](<Part 5 - Interaction Planning/images/prototype_main_interactions.png>)
 
-*Figure 1. Main screen with interactions I1 to I6, I9 and I10. Source: our design; code: prototype_interactions.ipynb.*
+*Figure 5.1. Main screen with interactions I1 to I6, I9 and I10. Source: our design; code: prototype_interactions.ipynb.*
 
 ![Detail screen wireframe with numbered marks: filters, reset, link, night mode, the selected country outlined in the dumbbell, the map and the box plots, a tooltip on the map, the sort toggle and the selected-country panel.](<Part 5 - Interaction Planning/images/prototype_detail_interactions.png>)
 
-*Figure 2. Detail screen with interactions I1 to I4, I6, I7 and I8 to I10. Source: our design; code: prototype_interactions.ipynb.*
+*Figure 5.2. Detail screen with interactions I1 to I4, I6, I7 and I8 to I10. Source: our design; code: prototype_interactions.ipynb.*
 
-*Use of AI in this part: Claude proposed interaction options and wrote the feasibility tests and the annotated wireframes; We decided the interactions and made further polishing on the dashboard content.*
+*Use of AI in this part: Claude proposed interaction options and wrote the feasibility tests and the annotated wireframes; we decided the interactions and made further polishing on the dashboard content.*
 
 ```{=latex}
 \newpage
@@ -299,7 +299,7 @@ Open the folder `Part 6 - Implementation and Delivery/dashboard/` and double-cli
 
 ## What was built
 
-The two screens planned in Parts 4 and 5 for Natalia. The main screen (Figures 1 to 3) shows guests, cancellations and price per month: two line charts and a calendar heatmap that share the same months. The detail screen (Figures 4 and 5) shows where the guests come from (a dumbbell chart and, next to it, a world map) and how long each market stays and how early it books (two box plots). Both screens fit one 16:9 screen, use the Okabe–Ito colours, which stay distinct with Natalia's deuteranopia, and have a night mode.
+We built the two screens planned in Parts 4 and 5 for Natalia. The main screen (Figures 6.1 to 6.3) shows guests, cancellations and price per month: two line charts and a calendar heatmap that share the same months. The detail screen (Figures 6.4 and 6.5) shows where the guests come from (a dumbbell chart and, next to it, a world map) and how long each market stays and how early it books (two box plots). Both screens fit one 16:9 screen, use the Okabe–Ito colours, which stay distinct with Natalia's deuteranopia, and have a night mode.
 
 After the teacher's feedback on our first delivery we changed two charts. The heatmap now uses five classes of one hue, darker meaning more, kept the same in the night mode, with no text in the cells; before, it had seven very similar purples, reversed at night, with dots. The animated bubble chart was removed, so the dashboard has no animation; it was first replaced by a static ridgeline, which we later removed to give the map its own card.
 
@@ -307,7 +307,7 @@ After the teacher's feedback on our first delivery we changed two charts. The he
 
 `code/build_dashboard.ipynb` aggregates the cleaned bookings with pandas into six small tables in `data/processed/`, keeping the hotel, year, month and country so that every filter and selection still works; medians are computed in advance for each filter combination. The country charts count guests of stays, not bookings, because Natalia plans for people who travel.
 
-The charts are built with Vega-Altair and drawn as SVG. The pages are plain HTML, CSS and JavaScript around them, because the keyboard navigation and announcements the accessibility guidelines require cannot be made with Altair alone. The data and the chart specifications are written as `data.js` and `specs.js`, so the pages open by double-click. The screens share `dashboard.css` and `dashboard.js`, and `theme.js` sets the night mode, which swaps each colour of the charts for a lighter or darker one, except the heatmap and map classes, so darker always means more.
+The charts are built in a Jupyter notebook with Vega-Altair (`code/build_dashboard.ipynb`), one of the tools the assignment allows, and drawn as SVG. The pages are only plain HTML, CSS and JavaScript around them, because the keyboard navigation and announcements the accessibility guidelines require cannot be made with Altair alone. The data and the chart specifications are written as `data.js` and `specs.js`, so the pages open by double-click. The screens share `dashboard.css` and `dashboard.js`, and `theme.js` sets the night mode, which swaps each colour of the charts for a lighter or darker one, except the heatmap and map classes, so darker always means more.
 
 All ten interactions of Part 5 were built: filters with reset, filters kept between screens, the linked month, tooltips, country selection, sorting, a Table button per chart and the night mode.
 
@@ -323,25 +323,25 @@ The code of the notebooks and of the dashboard pages was written with Claude, be
 
 ![Main screen: dark header band with the title, screen links and Night mode button, four key figures, a large line chart of guests per month for both hotels, a calendar heatmap of cancellations in five purple classes, a line chart of price, and the filter panel on the right.](<Part 6 - Implementation and Delivery/images/main_screen.png>)
 
-*Figure 1. Main screen at first load, both hotels and all years, 1536 × 864 px. Source: dashboard/index.html; screenshot: final_review.ipynb.*
+*Figure 6.1. Main screen at first load, both hotels and all years, 1536 × 864 px. Source: dashboard/index.html; screenshot: final_review.ipynb.*
 
 ![Main screen used with the keyboard: a point of the guests chart has a blue-and-white focus ring, the other hotel's line is dimmed, a dark box shows the exact value, and October 2015 is marked in the three charts and written in the Selected month box.](<Part 6 - Implementation and Delivery/images/main_screen_keyboard.png>)
 
-*Figure 2. Main screen used with the keyboard, with the focus ring, the value box and the linked month. Source: as Figure 1.*
+*Figure 6.2. Main screen used with the keyboard, with the focus ring, the value box and the linked month. Source: as Figure 6.1.*
 
 ![Main screen in night mode: dark page and chart boxes, the City Hotel line in sky blue and the Resort Hotel line in orange, the heatmap with the same five purple classes, and the filter panel.](<Part 6 - Implementation and Delivery/images/main_screen_night.png>)
 
-*Figure 3. Main screen in night mode. Source: as Figure 1.*
+*Figure 6.3. Main screen in night mode. Source: as Figure 6.1.*
 
 ![Detail screen at first load: four key figures, the dumbbell chart of the ten largest markets and Other, the world map of guests per country, the two box plots of nights and days booked ahead, and the filter panel with no country selected.](<Part 6 - Implementation and Delivery/images/detail_screen.png>)
 
-*Figure 4. Detail screen at first load, with no country selected. Source: dashboard/detail.html; screenshot: final_review.ipynb.*
+*Figure 6.4. Detail screen at first load, with no country selected. Source: dashboard/detail.html; screenshot: final_review.ipynb.*
 
 ![Detail screen in night mode with United Kingdom selected: its row is highlighted in the dumbbell and the box plots with green striped boxes and a bold name, it is outlined in green on the map, and the panel shows its values.](<Part 6 - Implementation and Delivery/images/detail_screen_night.png>)
 
-*Figure 5. Detail screen in night mode, United Kingdom selected. Source: as Figure 4.*
+*Figure 6.5. Detail screen in night mode, United Kingdom selected. Source: as Figure 6.4.*
 
-*Use of AI in this part: Claude made the code for the dashboard, and made a draft text that explained the files created. We followed Claude during the code implementations and made decisions on the go and at the end. More than 30 revisions were issued to Claude in order to arrive to the final version.*
+*Use of AI in this part: Claude made the code for the dashboard, and made a draft text that explained the files created. We followed Claude during the code implementations and made decisions on the go and at the end. More than 30 revisions were issued to Claude in order to arrive at the final version.*
 
 ```{=latex}
 \newpage
@@ -351,7 +351,7 @@ The code of the notebooks and of the dashboard pages was written with Claude, be
 # Part 7. Work Group and Reflections
 
 
-## Work organization
+## Work organisation
 
 We tried to work together as much as possible, especially in brainstorming sessions, where we discussed the dataset, our persona's questions and the charts that could answer them. Each of us refined the texts individually, trying to keep them brief, because shorter texts are simpler to read and communicate our decisions more efficiently. We used AI, described in the last section, mainly to build the dashboard, since we did not have enough knowledge of HTML, CSS, JavaScript and Vega-Altair to build it on our own.
 
@@ -370,7 +370,7 @@ The teacher's feedback on our first delivery showed us that this review was not 
 ```
 
 
-# Acknowledgments and use of AI
+# Acknowledgements and use of AI
 
 
 ## How the project was planned
@@ -383,7 +383,7 @@ Before any code was written, we set up a folder of planning documents, `Claude i
 - `aiRules.md`: the rules for the AI: plan before acting, never change data by hand, propose two or three options and wait for our choice, record every decision and every use of AI in a decision log, say so when unsure instead of guessing, and stop and ask when the documents disagree.
 - `skills/`: five guides from the course repository that set how the notebooks, the charts and the pages must be written: data-viz best practices, the DRACO design rules, accessible Jupyter notebooks, pattern rules for colour and heatmaps, and WCAG 2.2 accessibility.
 
-Every decision and every deviation from these documents, was written in the decision log (`log.md`) with its date, the task, who decided and why.
+Every decision and every deviation from these documents was written in the decision log (`log.md`) with its date, the task, who decided and why.
 
 ## Data
 
@@ -410,7 +410,7 @@ The only AI tool used was **Claude**. Where it was used, and what we did:
 - Part 7: Claude gave the text its structure; the reflections are ours.
 - All parts: formatting of the PDF files and of this report, and checks against the course guidelines.
 
-How it was used: for every design decision Claude proposed two or three options with their reasons and we chose one (recorded in our decision log). How we reviewed it: we read and edited every text, re-ran the notebooks and checked the figures of the texts against their outputs, and opened and used the dashboard ourselves, asking for changes. Each part ends with a line on how AI was used in it.
+How it was used: for more complex design decision Claude proposed two or three options with their reasons and we chose one (recorded in our decision log). How we reviewed it: we read and edited every text, re-ran the notebooks and checked the figures of the texts against their outputs, and opened and used the dashboard ourselves, asking for changes. Each part ends with a line on how AI was used in it.
 
 ```{=latex}
 \newpage

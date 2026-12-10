@@ -33,20 +33,20 @@ The map uses the Equal Earth projection, which keeps country areas true. Guest n
 
 ## Prototype and how it answers the questions
 
-Both screens share one frame (Figures 1 and 2): title, four key figures, a filter panel and a footer with the source. On the main screen Natalia reads Q1 in the large line chart and relates it to Q4 and Q6 in the two charts below, which share its months. On the detail screen the dumbbell ranks the markets and the map next to it shows where they are (Q2), and the box plots answer Q3 and Q5. No screen shows more than three charts, following the cognitive accessibility limits. We checked both themes with simulated deuteranopia (Figure 3): the hotel and selection colours reach 3:1 against their background, and all charts pass the DRACO design checks that apply to them.
+Both screens share one frame (Figures 4.1 and 4.2): title, four key figures, a filter panel and a footer with the source. On the main screen Natalia reads Q1 in the large line chart and relates it to Q4 and Q6 in the two charts below, which share its months. On the detail screen the dumbbell ranks the markets and the map next to it shows where they are (Q2), and the box plots answer Q3 and Q5. The main screen shows three charts; the detail screen shows four in three cards, as the two box plots share one card and one country axis, so each screen has at most three boxes to scan. We checked both themes with simulated deuteranopia (Figure 4.3): the hotel and selection colours reach 3:1 against their background, and all charts pass the DRACO design checks that apply to them.
 
 ## Figures
 
 ![Wireframe of the main screen: header, four KPI boxes, a large line chart, a calendar heatmap in five grey classes and a smaller line chart, and a filter panel on the right.](images/lowfi_main_screen.png)
 
-*Figure 1. Our main screen layout at 1536 × 864 pixels.*
+*Figure 4.1. Our main screen layout at 1536 × 864 pixels.*
 
 ![Wireframe of the detail screen: header, four KPI boxes, a dumbbell chart, a world map in grey classes, two box plots side by side, and a filter panel with the selected country.](images/lowfi_detail_screen.png)
 
-*Figure 2. Our layout for exploring guest origins and comparing markets.*
+*Figure 4.2. Our layout for exploring guest origins and comparing markets.*
 
 ![Colour swatches of the dashboard with contrast ratios, in the light and night themes, with normal vision and with simulated deuteranopia, and the five heatmap classes.](images/palette_check.png)
 
-*Figure 3. Hotel colours and heatmap classes in light and night mode, including simulated deuteranopia.*
+*Figure 4.3. Hotel colours and heatmap classes in light and night mode, including simulated deuteranopia.*
 
-*Use of AI in this part: Claude (Anthropic) proposed chart options and wrote the code of the encoding checks and the wireframes; we chose the charts, the colours and the layout, and reviewed and edited the text.*
+*Use of AI in this part: Claude wrote the code of the encoding checks and the wireframes as well as writing the description of the dashboard prototype; we chose the charts, the colours and the layout, and reviewed and edited the text.*

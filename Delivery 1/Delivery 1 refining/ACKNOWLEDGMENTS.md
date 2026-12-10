@@ -1,4 +1,4 @@
-# Acknowledgments
+# Acknowledgements
 
 Group 3: Guillem Calvo, Oscar Romero, Donato Fuejo · Presentation and Visualization, Master in Fundamental Principles of Data Science, Universitat de Barcelona, 2026–2027.
 
