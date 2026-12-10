@@ -29,6 +29,7 @@ I7 Select a country,a click on a France dot writes France and its guests in the 
 I7 Select a country,"France is highlighted in the four charts: 2 outlined dots, a striped box in C6 and C7, a green outline on the map",True,"{'c4': 2, 'c6': 1, 'c7': 1, 'c5': 1}"
 I7 Select a country,the KPIs follow the selection,True,"{'Countries of origin': '165', 'Largest market': 'Portugal', 'Guests from France': '17,299', 'France: cancelled': '18.6 %'}"
 I7 Select a country,a second click on France clears the selection,True,No country selected.
+I7 Select a country,clicks with the mouse leave no keyboard focus ring behind (found by the students: it stayed after the second click),True,0
 I7 Select a country,a click on a country of the map selects it (Germany) and outlines it,True,"{'c4': 2, 'c6': 1, 'c7': 1, 'c5': 1}"
 I7 Select a country,a click on the Germany box clears it again,True,
 I7 Select a country,"a click on a country name of C4 (France) selects it, and a second click clears it",True,France

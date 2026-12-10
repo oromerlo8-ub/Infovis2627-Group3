@@ -34,4 +34,4 @@ Scenario: in the first days of each month, Natalia sits at her desk to prepare t
 | Q5 | How far ahead do guests from each market book? | Detail |
 | Q6 | How does the nightly rate change through the year at each hotel? | Main |
 
-*Use of AI in this part: Claude (Anthropic) proposed options for the persona and the questions and drafted the text; the group chose the persona and the questions, and reviewed and edited the text.*
+*Use of AI in this part: Claude (Anthropic) proposed options for the persona and the questions and drafted the text; we chose the persona and the questions, and reviewed and edited the text.*

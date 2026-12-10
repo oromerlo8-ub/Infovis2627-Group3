@@ -60,7 +60,7 @@ light,detail.html,page text,Portugal,26.0,17.40432753274219,True,3.0,True
 light,detail.html,page text,25.8 % of guests,16.0,9.739769120526205,False,4.5,True
 light,detail.html,page text,Guests (all countries),16.0,9.739769120526205,False,4.5,True
 light,detail.html,page text,"145,980",26.0,17.40432753274219,True,3.0,True
-light,detail.html,page text,no country selected,16.0,9.739769120526205,False,4.5,True
+light,detail.html,page text,100 % of all,16.0,9.739769120526205,False,4.5,True
 light,detail.html,page text,Bookings cancelled (all),16.0,9.739769120526205,False,4.5,True
 light,detail.html,page text,37.1 %,26.0,17.40432753274219,True,3.0,True
 light,detail.html,page text,duplicates included,16.0,9.739769120526205,False,4.5,True
@@ -317,7 +317,7 @@ dark,detail.html,page text,Portugal,26.0,14.89167928254765,True,3.0,True
 dark,detail.html,page text,25.8 % of guests,16.0,7.951122139016174,False,4.5,True
 dark,detail.html,page text,Guests (all countries),16.0,7.951122139016174,False,4.5,True
 dark,detail.html,page text,"145,980",26.0,14.89167928254765,True,3.0,True
-dark,detail.html,page text,no country selected,16.0,7.951122139016174,False,4.5,True
+dark,detail.html,page text,100 % of all,16.0,7.951122139016174,False,4.5,True
 dark,detail.html,page text,Bookings cancelled (all),16.0,7.951122139016174,False,4.5,True
 dark,detail.html,page text,37.1 %,26.0,14.89167928254765,True,3.0,True
 dark,detail.html,page text,duplicates included,16.0,7.951122139016174,False,4.5,True

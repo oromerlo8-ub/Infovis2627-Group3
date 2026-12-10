@@ -171,7 +171,7 @@ function updateKpis() {
     // No country selected: the same two figures for all the guests
     setText('kpi-country-guests-label', 'Guests (all countries)');
     setText('kpi-country-guests', formatCount(kpis.guests));
-    setText('kpi-country-guests-context', 'no country selected');
+    setText('kpi-country-guests-context', '100 % of all');   // short, so the KPI row keeps its height when a country is selected
     setText('kpi-country-cancel-label', 'Bookings cancelled (all)');
     setText('kpi-country-cancel', formatPercent(kpis.cancel_rate));
     setText('kpi-country-cancel-context', 'duplicates included');
@@ -692,6 +692,13 @@ function connectNotes() {
 
 const FOCUS_BLUE = '#0066CC';
 
+// Found by the students: after a click on a mark, the chart redraws and the focus is put back on the mark by
+// script, which the browser treats as keyboard focus, so the focus ring stayed after a second click cleared the
+// selection. The ring and the value box are therefore drawn only when the last input was the keyboard.
+let POINTER_INPUT = false;
+document.addEventListener('pointerdown', function () { POINTER_INPUT = true; }, true);
+document.addEventListener('keydown', function () { POINTER_INPUT = false; }, true);
+
 function monthKeyFromLabel(label) {
   const words = label.split(': ')[0].split(', ')[1].split(' ');      // "City Hotel, August 2016: ..." -> August 2016
   const month = MONTH_NAMES.indexOf(words[0]) + 1;
@@ -806,7 +813,7 @@ function refreshKeyboard(name) {
     const all = [].concat.apply([], KEYBOARD[name].series.map(function (s) { return KEYBOARD[name].groups[s]; }));
     const again = all.find(function (el) { return markKey(el) === state.key; });
     if (again) { state.quiet = true; again.focus(); }
-  } else if (hadFocus && document.activeElement && KEYBOARD[name].parts.container.contains(document.activeElement)) {
+  } else if (hadFocus && !POINTER_INPUT && document.activeElement && KEYBOARD[name].parts.container.contains(document.activeElement)) {
     drawFocusRing(name, document.activeElement);
   }
 }
@@ -867,7 +874,7 @@ function onChartFocus(name, element) {
   });
   element.scrollIntoView({ block: 'nearest', inline: 'nearest' });
   // Ring and value box for keyboard focus only (a mouse click on a mark shows its selection, not a focus ring)
-  if (element.matches(':focus-visible')) {
+  if (element.matches(':focus-visible') && !POINTER_INPUT) {
     drawFocusRing(name, element);
     showValueBox(element);
   }

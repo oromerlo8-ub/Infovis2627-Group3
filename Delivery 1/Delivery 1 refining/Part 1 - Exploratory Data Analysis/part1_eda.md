@@ -70,4 +70,4 @@ In the raw data, 37.0% of bookings were cancelled, but the rate ranged from 9.6%
 
 Antonio, N., de Almeida, A. and Nunes, L. (2019). Hotel booking demand datasets. *Data in Brief*, 22, 41–49. https://doi.org/10.1016/j.dib.2018.11.126
 
-*Use of AI in this part: Claude (Anthropic) wrote the code of the exploration notebooks and of the cleaning script and drafted a first text; the group chose every cleaning rule, checked the figures against the notebook outputs and rewrote the text.*
+*Use of AI in this part: Claude (Anthropic) wrote the code of the exploration notebooks and of the cleaning script and drafted a first text; we chose every cleaning rule, checked the figures against the notebook outputs and rewrote the text.*

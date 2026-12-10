@@ -145,7 +145,7 @@ Scenario: in the first days of each month, Natalia sits at her desk to prepare t
 | Q5 | How far ahead do guests from each market book? | Detail |
 | Q6 | How does the nightly rate change through the year at each hotel? | Main |
 
-*Use of AI in this part: Claude created a simple structure draft and helped doing brainstorming when we got stuck; the group chose the persona and the questions, Claude reviewed the text and made further suggestions.*
+*Use of AI in this part: Claude created a simple structure draft and helped doing brainstorming when we got stuck; we chose the persona and the questions, Claude reviewed the text and made further suggestions.*
 
 ```{=latex}
 \newpage
@@ -171,7 +171,7 @@ We interpreted CN as Canada because China already appeared as CHN and no other e
 
 Portugal stood out because 56.7% of its bookings were cancelled, compared with 37.1% overall. When we looked more closely, we found that many Portuguese bookings with non-refundable deposits had identical details. Leaving out the non-refundable bookings lowered Portugal’s rate to 39.0%, which showed how much this group influenced the comparison. Without a booking identifier, we could not tell which repeats were separate reservations, so we kept them and added a note beside the cancellation figures.
 
-*Use of AI in this part: Claude wrote the notebook code that checks the country codes and drafted the text considering our decisions; the group decided the country labels and how to treat the repeated bookings, reviewed and edited the text.*
+*Use of AI in this part: Claude wrote the notebook code that checks the country codes and drafted the text considering our decisions; we decided the country labels and how to treat the repeated bookings, reviewed and edited the text.*
 
 ```{=latex}
 \newpage
@@ -307,17 +307,17 @@ After the teacher's feedback on our first delivery we changed two charts. The he
 
 `code/build_dashboard.ipynb` aggregates the cleaned bookings with pandas into six small tables in `data/processed/`, keeping the hotel, year, month and country so that every filter and selection still works; medians are computed in advance for each filter combination. The country charts count guests of stays, not bookings, because Natalia plans for people who travel.
 
-The charts are built with Vega-Altair and drawn as SVG. The pages are plain HTML, CSS and JavaScript around them, because the keyboard navigation and announcements the accessibility guidelines require cannot be made with Altair alone. The data and the chart specifications are written as `data.js` and `specs.js`, so the pages open by double-click. The screens share `dashboard.css` and `dashboard.js`, and `theme.js` sets the night mode, which swaps each colour of the charts for a lighter or darker one, except the heatmap classes.
+The charts are built with Vega-Altair and drawn as SVG. The pages are plain HTML, CSS and JavaScript around them, because the keyboard navigation and announcements the accessibility guidelines require cannot be made with Altair alone. The data and the chart specifications are written as `data.js` and `specs.js`, so the pages open by double-click. The screens share `dashboard.css` and `dashboard.js`, and `theme.js` sets the night mode, which swaps each colour of the charts for a lighter or darker one, except the heatmap and map classes, so darker always means more.
 
 All ten interactions of Part 5 were built: filters with reset, filters kept between screens, the linked month, tooltips, country selection, sorting, a Table button per chart and the night mode.
 
 ## Accessibility and review
 
-Every chart can be used with the keyboard, has a text alternative and a data table, and, except in the heatmap and the map, never shows a value by colour alone: line styles and labels for the hotels, and the stripes, outline and bold name of the selected country. `code/build_dashboard.ipynb` checks every chart against the DRACO hard rules and compares every value Vega draws with pandas for all filter combinations; `code/browser_checks.ipynb` opens both screens in a browser, in both themes and at 200 % zoom, and runs 128 checks of interactions, keyboard use, text alternatives, contrast and layout, all passed; `code/final_review.ipynb` reviews the course checklists and takes the screenshots. Two limitations remain: the heatmap and the map show their values by lightness only, with the numbers in the tooltips and tables, and no chart of the detail screen reaches 40 % of its area. No real screen reader was used. In the data, 26.8 % of the rows repeat an earlier row and are kept, because without a booking identifier they cannot be told apart from separate reservations, so the key figures say "duplicates included".
+Every chart can be used with the keyboard, has a text alternative and a data table, and, except in the heatmap and the map, never shows a value by colour alone: line styles and labels for the hotels, and the stripes, outline and bold name of the selected country. `code/build_dashboard.ipynb` checks every chart against the DRACO hard rules and compares every value Vega draws with pandas for all filter combinations; `code/browser_checks.ipynb` opens both screens in a browser, in both themes and at 200 % zoom, and runs 129 checks of interactions, keyboard use, text alternatives, contrast and layout, all passed; `code/final_review.ipynb` reviews the course checklists and takes the screenshots. Two limitations remain: the heatmap and the map show their values by lightness only, with the numbers in the tooltips and tables, and no chart of the detail screen reaches 40 % of its area. No real screen reader was used. In the data, 26.8 % of the rows repeat an earlier row and are kept, because without a booking identifier they cannot be told apart from separate reservations, so the key figures say "duplicates included".
 
 ## Use of AI
 
-The code of the notebooks and of the dashboard pages was written with Claude, because the group did not know enough HTML, CSS, JavaScript and Vega-Altair to build it alone. Every design option was proposed with alternatives and chosen by the group, and each decision is recorded in our log. The group read and tested the dashboard, re-ran the notebooks and compared the figures of the texts with their outputs. Claude also drafted this text, which the group reviewed and edited.
+The code of the notebooks and of the dashboard pages was written with Claude, because we did not know enough HTML, CSS, JavaScript and Vega-Altair to build it alone. Every design option was proposed with alternatives and chosen by us, and each decision is recorded in our log. We read and tested the dashboard, re-ran the notebooks and compared the figures of the texts with their outputs. Claude also drafted this text, which we reviewed and edited.
 
 ## Figures
 
@@ -375,15 +375,15 @@ The teacher's feedback on our first delivery showed us that this review was not 
 
 ## How the project was planned
 
-Before any code was written, the group set up a folder of planning documents, `Claude instructions`, that Claude had to follow throughout the project. It is not part of this delivery, but it can be shown on request.
+Before any code was written, we set up a folder of planning documents, `Claude instructions`, that Claude had to follow throughout the project. It is not part of this delivery, but it can be shown on request.
 
-- `spec.md`: the goal of the project, the dataset and its known problems, what was already decided (tools, two screens, accessibility as a requirement, desktop or tablet only), what the group decides and the AI only proposes (audience, persona, questions, fields, cleaning rules, charts and interactions), and the quality criteria.
+- `spec.md`: the goal of the project, the dataset and its known problems, what was already decided (tools, two screens, accessibility as a requirement, desktop or tablet only), what we decide and the AI only proposes (audience, persona, questions, fields, cleaning rules, charts and interactions), and the quality criteria.
 - `architecture.md`: the folder structure, the tools (pandas, Vega-Altair, plain HTML, CSS and JavaScript), which course material to read for each part, how the dashboard must open (by double-click, with no server), and how conflicts between the brief, the course and the skills are settled.
-- `tasks.md`: the work split into phases, one per part of the brief, each task with a check that says when it is done; the tasks marked as group decisions could only be closed after the group chose among the options.
-- `aiRules.md`: the rules for the AI: plan before acting, never change data by hand, propose two or three options and wait for the group's choice, record every decision and every use of AI in a decision log, say so when unsure instead of guessing, and stop and ask when the documents disagree.
+- `tasks.md`: the work split into phases, one per part of the brief, each task with a check that says when it is done; the tasks marked as our decisions could only be closed after we chose among the options.
+- `aiRules.md`: the rules for the AI: plan before acting, never change data by hand, propose two or three options and wait for our choice, record every decision and every use of AI in a decision log, say so when unsure instead of guessing, and stop and ask when the documents disagree.
 - `skills/`: five guides from the course repository that set how the notebooks, the charts and the pages must be written: data-viz best practices, the DRACO design rules, accessible Jupyter notebooks, pattern rules for colour and heatmaps, and WCAG 2.2 accessibility.
 
-Every decision of the group, and every deviation from these documents, was written in the decision log (`log.md`) with its date, the task, who decided and why.
+Every decision and every deviation from these documents, was written in the decision log (`log.md`) with its date, the task, who decided and why.
 
 ## Data
 
@@ -410,7 +410,7 @@ The only AI tool used was **Claude**. Where it was used, and what we did:
 - Part 7: Claude gave the text its structure; the reflections are ours.
 - All parts: formatting of the PDF files and of this report, and checks against the course guidelines.
 
-How it was used: for every design decision Claude proposed two or three options with their reasons and the group chose one (recorded in the group's decision log). How we reviewed it: we read and edited every text, re-ran the notebooks and checked the figures of the texts against their outputs, and opened and used the dashboard ourselves, asking for changes. Each part ends with a line on how AI was used in it.
+How it was used: for every design decision Claude proposed two or three options with their reasons and we chose one (recorded in our decision log). How we reviewed it: we read and edited every text, re-ran the notebooks and checked the figures of the texts against their outputs, and opened and used the dashboard ourselves, asking for changes. Each part ends with a line on how AI was used in it.
 
 ```{=latex}
 \newpage

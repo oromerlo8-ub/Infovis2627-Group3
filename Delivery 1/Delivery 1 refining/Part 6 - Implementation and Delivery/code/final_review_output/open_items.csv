@@ -2,7 +2,6 @@ checklist,item,result,evidence
 DRACO,Soft: the main quantitative field is on position,adapted,"C2 shows the % cancelled by five classes of one hue (darker = more) with no text in the cells (a calendar heatmap, students' choice; colour revised after the teacher's feedback, labels removed on 7 December); all other measures are on position"
 DRACO,Maps,outside DRACO,"C5 judged with the GeoHandout: TopoJSON, Equal Earth projection, map of the data period, classes named in the legend"
 Data-viz,Works on mobile without sideways scrolling,not applicable (adapted),Computer or tablet only (architecture.md); at 200 % zoom and tablet widths no sideways scrolling
-Data-viz,One focal chart takes at least 40 % of the area,partly met,"Main screen: C1 takes 46 %; detail screen: the largest box (the two box plots) takes 39 %, the other two 22 % each"
 Notebook,Data exported to a file separate from the HTML,met (adapted),"data.js instead of data.json (opens by double-click, architecture.md)"
 WCAG,Navigation controls fit on a phone,not applicable,The dashboard is for a computer or a tablet (architecture.md): designed for a 16:9 screen and checked down to a 768 px wide tablet
 WCAG,The SVG focus indicator is drawn in its own group above the marks (correct z-order),met (adapted),"Drawn in an SVG overlay outside Vega's SVG, the ""correct solution"" of the same skill section; never covered by titles or legends"

@@ -18,4 +18,4 @@ We interpreted CN as Canada because China already appeared as CHN and no other e
 
 Portugal stood out because 56.7% of its bookings were cancelled, compared with 37.1% overall. When we looked more closely, we found that many Portuguese bookings with non-refundable deposits had identical details. Leaving out the non-refundable bookings lowered Portugal’s rate to 39.0%, which showed how much this group influenced the comparison. Without a booking identifier, we could not tell which repeats were separate reservations, so we kept them and added a note beside the cancellation figures.
 
-*Use of AI in this part: Claude (Anthropic) wrote the notebook code that checks the country codes and drafted the text; the group decided the country labels and how to treat the repeated bookings, and reviewed and edited the text.*
+*Use of AI in this part: Claude (Anthropic) wrote the notebook code that checks the country codes and drafted the text; we decided the country labels and how to treat the repeated bookings, and reviewed and edited the text.*

@@ -49,4 +49,4 @@ Both screens share one frame (Figures 1 and 2): title, four key figures, a filte
 
 *Figure 3. Hotel colours and heatmap classes in light and night mode, including simulated deuteranopia.*
 
-*Use of AI in this part: Claude (Anthropic) proposed chart options and wrote the code of the encoding checks and the wireframes; the group chose the charts, the colours and the layout, and reviewed and edited the text.*
+*Use of AI in this part: Claude (Anthropic) proposed chart options and wrote the code of the encoding checks and the wireframes; we chose the charts, the colours and the layout, and reviewed and edited the text.*

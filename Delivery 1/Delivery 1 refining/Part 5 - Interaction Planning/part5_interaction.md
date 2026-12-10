@@ -47,4 +47,4 @@ Every chart feature was built in a small Vega-Altair test and compiled to SVG; t
 
 *Figure 2. Detail screen with interactions I1 to I4, I6, I7 and I8 to I10. Source: our design; code: prototype_interactions.ipynb.*
 
-*Use of AI in this part: Claude (Anthropic) proposed interaction options and wrote the feasibility tests and the annotated wireframes; the group chose the interactions and removed the animation after the teacher's feedback, and reviewed and edited the text.*
+*Use of AI in this part: Claude (Anthropic) proposed interaction options and wrote the feasibility tests and the annotated wireframes; we chose the interactions and removed the animation after the teacher's feedback, and reviewed and edited the text.*
