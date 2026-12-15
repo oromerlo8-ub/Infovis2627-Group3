@@ -1,0 +1,7 @@
+group,lead_group,bookings,cancelled,cancel_rate
+All other guests,0–30 days,5672,557,0.0982
+All other guests,31–90 days,2065,751,0.3637
+All other guests,Over 90 days,1369,745,0.5442
+United Kingdom,0–30 days,542,30,0.0554
+United Kingdom,31–90 days,406,63,0.1552
+United Kingdom,Over 90 days,319,64,0.2006
