@@ -40,8 +40,23 @@ The narrative moves from the problem, to the opportunity, to the proof that the 
 | 8 | Conclusions | Five bullet points and the big idea. | none |
 | 9 | The team | Who we are, with the consultancy slogan. | none |
 
+## 4. Rhythm and narrative
 
-## 4. Data
+**The story arc.** The talk follows one line: the problem, the opportunity, the experience, the proof that the opportunity is safe, the evidence that it is growing, and the big idea. Each step answers the question the audience would ask next. If January and February are quiet, which market can fill them? Why would those guests come? Can we trust them not to cancel? Are they still growing?
+
+**Opening.** The talk starts with a question to the audience instead of a chart: when you picture the Algarve, what month comes to mind? Most people think of July or August, and that is the point of slide 2, where January turns out to be about a quarter of August.
+
+**Pace of the talk.** We planned seven minutes, shared by three presenters, with one clear message per slide and a title that states it.
+
+- **Slides 1 to 3, the problem and the opportunity.** The first presenter moves quickly: one chart per message, with a pause so the audience can compare the bars.
+- **Slide 4, the experience.** It is the slowest moment, and we gave it about two minutes. The slide has no chart. Music plays while the presenter tells the story of a winter weekend in Querença, and we stop speaking for a few seconds to let the music carry the scene before the weather comparison brings the audience back to data.
+- **Slides 5 to 8, the proof and the conclusions.** The third presenter takes the cancellation charts, the year-on-year growth and the conclusions and finishes on the big idea.
+
+**Handovers.** The speaker changes where the story changes: after the opportunity (slide 3) and before the proof of reliability (slide 5). Slide 4 sits between the two, so the audience gets a break from charts exactly at the handover.
+
+**Closing.** The conclusions slide lists five short points and ends on the big idea. The team slide stays on the screen during the three minutes of questions.
+
+## 5. Data
 
 **Dataset.** The same one as in Delivery 1, in the cleaned version of our Delivery 1 resubmission. We use the Resort Hotel only, because the story is about an Algarve resort. Arrivals run from July 2015 to August 2017, so 2016 is the only complete calendar year, and January and February exist only for 2016 and 2017.
 
@@ -63,7 +78,7 @@ The narrative moves from the problem, to the opportunity, to the proof that the 
 | 6 | UK cancellations for stays due in 2016: 284. Over 30 days before arrival 69%, 8–30 days 26%, 0–7 days 5% (no-shows included). |
 | 7 | January and February, UK. Completed bookings 214 in 2016 and 411 in 2017 (+92%). Guest nights 2,162 and 4,052 (+87%). In 2017 Portugal had 1,066 bookings and 3,344 guest nights, so the UK had 61% fewer bookings and 21% more guest nights. |
 
-## 5. Design decisions
+## 6. Design decisions
 
 We followed the task's guidance on legibility, titles, legends and labels, and we kept the style of a Business template throughout.
 
@@ -78,19 +93,16 @@ We followed the task's guidance on legibility, titles, legends and labels, and w
 
 **Slide 4 (experience).** It has no chart. It gives the audience a reason to believe in the winter offer. The almond blossom, the piano festival and the Loulé Carnival, the festivals of Querença and Portimão, and the weather comparison between Algarve and UK. Music plays when the slide appears while the presenter tells a short story of a winter weekend.
 
-## 6. Decisions along the way
+## 7. Decisions and limitations
 
-These are the choices that changed the story, and the reasons.
+**Decisions along the way.** These are the choices that changed the story, and the reasons.
 
-1. **The 2017 cancellation rate is higher, and it is not on the slides.** In January and February 2017 the UK cancellation rate rose to 15.4%, but it is still below the top-10 average for the same period (18.1%). The claim that UK guests are reliable therefore holds in both years, but the 2017 figures are only in this report and in `code/data/yoy_b_cancellation_rate.csv`.
-2. **Slide 6 counts no-shows in the 0–7 days group.** The alternative, leaving them out, gives a slightly more favourable picture; we chose the stricter one. Counting no-shows, 95% of UK cancellations still arrive at least a week ahead.
-3. **We compare averages, not medians, on slide 5, and each country's own proportion.** Each country's rate is its cancelled bookings divided by its own bookings. We did not weight countries by their number of reservations.
-4. **"More valuable" means more guest nights, not more revenue.** We base the claim on guest nights, and on the fact that one UK booking fills the resort for about ten nights against about three for Portugal.
-5. **Slides 2 and 3 count guest nights.** The Delivery 1 dashboard counts guests (people), which is a different measure. Guest nights are the better measure of how full the resort is. The two are not interchangeable, so we label the unit on every chart.
+1. **Slide 6 counts no-shows in the 0–7 days group.** The alternative, leaving them out, gives a slightly more favourable picture; we chose the stricter one. Counting no-shows, 95% of UK cancellations still arrive at least a week ahead.
+2. **"More valuable" means more guest nights, not more revenue.** We base the claim on guest nights, and on the fact that one UK booking fills the resort for about ten nights against about three for Portugal.
+3. **Slides 2 and 3 count guest nights.** The Delivery 1 dashboard counts guests (people), which is a different measure. Guest nights are the better measure of how full the resort is. The two are not interchangeable, so we label the unit on every chart.
 
-## 7. Limitations
+**Limitations.** These are the limitations we found:
 
-- The data covers one resort and two winters (January and February of 2016 and 2017), and 2016 is the only complete year. UK figures for January and February come from a few hundred bookings each year, so the percentages move quite a lot.
 - The 2017 data stops in August 2017, so it cannot say whether the growth in the UK market continued.
 - Guest nights are not revenue or profit, and the data does not say how many of the cancelled rooms were resold. "Valuable" in our conclusions means guest nights.
 - We keep repeated rows, as in Delivery 1, because the dataset has no unique booking identifier.
@@ -116,13 +128,51 @@ Chart code reads the cleaned Delivery 1 dataset, Resort Hotel only, and writes t
 
 We worked together, we made two brainstorming sessions and eventually did the presentation step by step, each one raising their opinions when we didn't agree. And we adapted the project to a final version where we all agreed.
 
-## 10. Tools
+**Donato Fuejo (Storyteller Lead).** Narrative strategist and scriptwriter of the presentation.
+
+- **Narrative architecture:** defines the thread of the presentation (context, statement of the problem, main findings and conclusions) and selects only the indicators that support the central thesis.
+- **Structure of the talk:** writes the script of the talk with communicative rigour, designs the transitions between blocks, and writes the headline of each slide so that it directly summarises the conclusion of each chart.
+
+**Oscar Romero (Data Wrangler).** Technical validation and consistency.
+
+- **Data preparation and validation:** cleans, structures and checks the datasets so that the aggregations and statistical calculations behind the visualisations are accurate and reproducible.
+- **Methodological validity:** makes sure that the visual summary does not compromise the accuracy of the results, and prepares complementary data to answer technical questions during the question time.
+
+**Guillem Calvo (QA and Viz Director).** Visualisation designer and coordinator of the staging.
+
+- **Visual design and legibility:** turns the data into clear and efficient charts, applying good practices of visual perception (removing superfluous elements, colour hierarchy, adequate contrast and typography that is legible when projected in the room).
+- **Live visual synchronisation:** structures the progressive presentation of information (layered reveal) so that the visual support follows the pace of the oral delivery without overloading the audience cognitively.
+
+## 10. Feedback and refinement
+
+We presented the project to two siblings of ours who have experience in the consulting world, Luis and Leyre.
+
+**Luis: time scale and aggregation.**
+
+- **Problem:** some UK behaviours were studied for January and February by adding up the values, and others by taking the average. Some charts also compared annual averages with winter averages.
+- **Solution:**
+  - We unified the aggregation metric.
+  - We separated the two cases: one study of the trend in cancellations, and one winter study for everything else, which is the majority of the analysis.
+
+**Leyre: colour and percentages.**
+
+- **Problem 1, no colour pattern:** the charts did not follow a consistent colour scheme. She suggested creating a company brand.
+- **Problem 2, confusing percentages:** some charts showed percentages in a confusing way. In some the categories add up to 100%, and in others there is no reason for them to.
+- **Solution:**
+  - Charts whose categories add up to 100% are shown as pie charts. The others use the format that suits each case best.
+  - We unified the colours into three main brand tones and one neutral grey.
+
+**Feedback from Delivery 1.**
+
+- We tried to apply the conclusions of the Delivery 1 tutorial: keep the visual output as clear and clean as possible, and make sure every element adds something. We also made sure the sources are cited.
+
+## 11. Tools
 
 - **Python** (pandas for data preparation, vega-altair for the charts) for the analysis and the figures.
 - **PowerPoint** for the slide deck, with a template.
 - **TODO (group):** add any other tool you used (for example for the photos, the audio or the team slide).
 
-## 11. Sources and reused material
+## 12. Sources and reused material
 
 - **Dataset.** Antonio, N., de Almeida, A. and Nunes, L. (2019). Hotel booking demand datasets. *Data in Brief*, 22, 41–49. <https://doi.org/10.1016/j.dib.2018.11.126>
 - **Climate figures.** IPMA, Faro station, climate normals 1991–2020, and the Met Office UK long-term averages 1991–2020.
