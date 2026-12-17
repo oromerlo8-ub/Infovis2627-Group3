@@ -1,0 +1,7 @@
+country,group,cancellations,pct,total,order
+United Kingdom,Over 30 days,359,72.82,493,0
+United Kingdom,8–30 days,109,22.11,493,1
+United Kingdom,0–7 days,25,5.07,493,2
+Portugal,Over 30 days,1198,60.41,1983,0
+Portugal,8–30 days,414,20.88,1983,1
+Portugal,0–7 days,371,18.71,1983,2

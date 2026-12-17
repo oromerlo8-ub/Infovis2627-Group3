@@ -1,0 +1,4 @@
+days_before_arrival,cancellations,pct_of_cancellations,total,no_shows_included
+Over 30 days,196,69.01,284,True
+8–30 days,74,26.06,284,True
+0–7 days,14,4.93,284,True

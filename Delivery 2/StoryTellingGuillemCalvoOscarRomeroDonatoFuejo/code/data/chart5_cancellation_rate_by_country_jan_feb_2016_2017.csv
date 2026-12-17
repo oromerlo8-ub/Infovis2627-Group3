@@ -1,0 +1,11 @@
+bookings,guests,cancelled,pct_of_hotel_guests,cancellation_rate_pct,country
+61,123,20,1.26,32.79,Brazil
+2859,4947,830,50.86,29.03,Portugal
+95,177,16,1.82,16.84,Italy
+137,267,22,2.75,16.06,Ireland
+96,176,13,1.81,13.54,Germany
+210,424,25,4.36,11.9,France
+52,135,6,1.39,11.54,Poland
+701,1363,76,14.01,10.84,United Kingdom
+533,1095,55,11.26,10.32,Spain
+86,170,8,1.75,9.3,Netherlands

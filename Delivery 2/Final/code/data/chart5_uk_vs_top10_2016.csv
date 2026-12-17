@@ -1,0 +1,11 @@
+country,bookings,guests,cancelled,rate,name
+NLD,251,496,21,8.4,Netherlands
+DEU,691,1264,61,8.8,Germany
+GBR,3177,6329,284,8.9,United Kingdom
+BEL,184,375,17,9.2,Belgium
+FRA,722,1462,73,10.1,France
+IRL,958,1935,126,13.2,Ireland
+USA,215,475,29,13.5,United States
+ITA,181,372,27,14.9,Italy
+ESP,1751,3737,349,19.9,Spain
+PRT,8289,15932,3607,43.5,Portugal
