@@ -46,13 +46,13 @@ The narrative moves from the problem, to the opportunity, to the proof that the 
 
 **Opening.** The talk starts with a question to the audience instead of a chart: when you picture the Algarve, what month comes to mind? Most people think of July or August, and that is the point of slide 2, where January turns out to be about a quarter of August.
 
-**Pace of the talk.** We planned seven minutes, shared by three presenters, with one clear message per slide and a title that states it.
+**Pace of the talk.** We planned seven minutes, shared by three speakers, with one clear message per slide and a title that states it.
 
-- **Slides 1 to 3, the problem and the opportunity.** The first presenter moves quickly: one chart per message, with a pause so the audience can compare the bars.
-- **Slide 4, the experience.** It is the slowest moment, and we gave it about two minutes. The slide has no chart. Music plays while the presenter tells the story of a winter weekend in Querença, and we stop speaking for a few seconds to let the music carry the scene before the weather comparison brings the audience back to data.
-- **Slides 5 to 8, the proof and the conclusions.** The third presenter takes the cancellation charts, the year-on-year growth and the conclusions and finishes on the big idea.
+- **Speaker 1, slides 1 to 3: the problem and the opportunity.** The first speaker moves quickly: one chart per message, with a pause so the audience can compare the bars.
+- **Speaker 2, slides 4 to 6: the experience and the proof.** Slide 4 is the slowest moment, and we gave it about two minutes. It has no chart. Music plays while the speaker tells the story of a winter weekend in Querença, and we stop speaking for a few seconds to let the music carry the scene before the weather comparison brings the audience back to data. Slides 5 and 6 then show that UK guests are reliable: the cancellation rate and the timing of cancellations.
+- **Speaker 3, slides 7 to 9: the growth and the conclusions.** The third speaker presents the year-on-year growth of the UK market, finishes on the conclusions and the big idea, and closes with the team slide.
 
-**Handovers.** The speaker changes where the story changes: after the opportunity (slide 3) and before the proof of reliability (slide 5). Slide 4 sits between the two, so the audience gets a break from charts exactly at the handover.
+**Handovers.** The speaker changes where the story changes: after the opportunity (slide 3) and after the proof of reliability (slide 6). Each speaker therefore owns one part of the argument: the problem and the opportunity, the experience and the evidence that the UK is safe, and the evidence that it is growing.
 
 **Closing.** The conclusions slide lists five short points and ends on the big idea. The team slide stays on the screen during the three minutes of questions.
 
